@@ -84,6 +84,8 @@ Short and common handles collide all the time. Distinctive handles still get squ
 - **A dump hit is a lead.** It becomes evidence once the specific rows are preserved and checked.
 - **One provider's empty result says little.** Another provider or index may have it. A hit you can't reproduce elsewhere is weaker, but still a lead.
 - **A breach row describes its dump date.** It may hold junk, typos or someone else's details.
+- **Leaks check each other.** A field that should be stable, such as a date of birth or passport number, can be compared across independent leaks from different years and sources. Agreement corroborates the row; a mismatch says something is wrong with one of them. Two leaks resold by the same broker may share an origin and count once.
+- **Records can link people as well as identify them.** In the Navalny investigation, co-travellers on a group booking and a cluster of vehicles registered to one address tied officers to each other. At the address, 191 registrations had no apartment numbers, were all aged 23–50, and 84% were men, a pattern consistent with a work address used as cover. Such patterns are leads that need the same base-rate check as any other match.
 
 ## IP addresses and geolocation
 
@@ -138,5 +140,6 @@ Some ways of reading these signals:
 - Unit 42 on passive DNS pivoting: <https://unit42.paloaltonetworks.com/connecting-the-dots-in-cyber-threat-campaigns-part-2-passive-dns/>
 - Europol on CGNAT: <https://www.europol.europa.eu/media-press/newsroom/news/are-you-sharing-same-ip-address-criminal-law-enforcement-call-for-end-of-carrier-grade-nat-cgn-to-increase-accountability-online>
 - MaxMind on geolocation accuracy: <https://support.maxmind.com/knowledge-base/articles/ip-geolocation-risk-data-maxmind>
+- Bellingcat, "Hunting the Hunters" (2020), on cross-checking leaks and co-travel and address clusters: <https://www.bellingcat.com/news/uk-and-europe/2020/12/14/navalny-fsb-methodology/>
 - Kaspersky on the Olympic Destroyer false flag: <https://securelist.com/the-devils-in-the-rich-header/84348/>
 - The selector table and weak-source table come from working practice, not a published standard. The WHOIS-privacy, bulk-registrar and shared-certificate rows rest on general practice.

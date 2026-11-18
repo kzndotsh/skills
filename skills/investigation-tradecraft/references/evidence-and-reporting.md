@@ -10,6 +10,7 @@ How investigators collect material so it survives scrutiny, keep notes another p
 - Harmful and illegal content
 - Leaked and hacked data
 - Data minimisation
+- Before publishing
 - Writing findings
 - Referrals, reports and takedowns
 - Corrections
@@ -79,7 +80,14 @@ Logs and drafts may be read by opposing counsel or the subject in litigation, so
 - **Offender vocabulary is best sourced from the human or vetted LE and NGO references.** Building it by browsing offender spaces is not appropriate.
 - **In cases that may involve children or illegal content, media stays unfetched.** Record the URL or filename. The human decides on any specific item, except suspected CSAM, which stays unfetched whoever names it.
 - **Graphic material.** A warning and a text description usually serve better than surfacing it directly.
-- **Repeated exposure harms the people reviewing it.** Vicarious trauma builds up over time, and resilience doesn't stop it. Watching only what the finding needs, using stills or text descriptions rather than replaying video, and rotating who reviews it all limit the exposure. When work will involve graphic material, the human is better told in advance.
+- **Repeated exposure harms the people reviewing it.** Vicarious trauma builds up over time, and resilience doesn't stop it; people can feel fine for a long time until one day they don't. Habits practitioners use:
+  - asking whether the item has to be viewed at all, since what is seen can't be unseen;
+  - muting video and scrubbing through it first, since sound often leaves a stronger imprint than images;
+  - blurring images by default and opening only what the finding needs;
+  - stills or text descriptions instead of replaying video;
+  - rotating who reviews material, and keeping work separate from home life.
+
+  Hateful text and extremist imagery do harm too, as does "moral injury": watching evidence of atrocity being dismissed as fake. For an agent, that means warning the human before surfacing distressing material, describing it in text by default, and telling them in advance when work will involve graphic content.
 
 ## Leaked and hacked data
 
@@ -92,6 +100,25 @@ Logs and drafts may be read by opposing counsel or the subject in litigation, so
 ## Data minimisation
 
 Collecting what is relevant to a clear question, and keeping bystanders' personal data out of notes and work product, reduces exposure and disclosure burdens. Minimisation concerns what is stored and shared. It is not a reason to drop a lawful lead on someone whose involvement is the open question. Nor is that principle a licence for bulk collection on everyone who matches a filter. A bulk query is better preceded by a stated purpose, and its output kept to what that purpose needs.
+
+## Before publishing
+
+Bellingcat's Principles for Data Collection ask four questions before using information, even when it is public:
+
+1. **Purpose.** Does it serve the investigation and the public interest? It needs to do both.
+2. **Harm.** Could anyone be hurt by publishing it, including if it is wrong or out of date? Are victims protected from those consequences?
+3. **Alternatives.** Is there an approach that serves the purpose better, or does less harm?
+4. **Verification and correction.** Can it be verified? Can the people in it be told before publication? How will errors found later be corrected?
+
+Points that follow from them:
+
+- **The method can expose people too.** Showing how a location or link was found builds trust, but it can also identify the person who filmed, a source, or a subject's relatives. Sometimes the right answer is to show less than you would like, or not to publish at all.
+- **People who appear but didn't post.** Bystanders, victims and children visible in footage deserve care, especially when someone else posted it. Using a redacted screenshot rather than an embedded post allows names to be removed and faces blurred. Bellingcat removes children from images it uses.
+- **Relatives and associates.** Information about them may be needed to establish a link, but it seldom needs publishing.
+- **Right of reply.** People and organisations accused of wrongdoing are usually given the chance to respond and reasonable time to do it, unless they can't be reached or have said they won't respond. Contacting them is still the human's step (see OpSec above).
+- **Amplification.** Linking to extremist or graphic material sends traffic to it. Sometimes a description and an archived capture serve instead.
+- **Legal review.** Accusations against named people may need checking by a lawyer before publication.
+- **Datasets.** Collected data shared onward only for the original purpose or one compatible with it, under an agreement on how it will be used.
 
 ## Writing findings
 
@@ -136,5 +163,10 @@ When a shared finding turns out wrong, a visible correction (the amendment, its 
 - Verification Handbook (EJC): <https://datajournalism.com/read/handbook/verification-1/verifying-user-generated-content/3-verifying-user-generated-content>
 - CSAM handling guidance (CEOP): <https://www.ceopeducation.co.uk/professionals/blogs/what-to-do-if-you-come-across-child-sexual-abuse-material/>
 - DFRLab, 360/OS 2019 on ethical norms, graphic content and researchers as targets: <https://dfrlab.org/2019/06/22/360-os-2019-ethical-norms-and-methods-in-open-source-research/>, <https://www.atlanticcouncil.org/blogs/new-atlanticist/wanted-a-code-of-ethics-for-open-source-researchers>
+- Bellingcat, Editorial Standards & Practices (2022): <https://www.bellingcat.com/app/uploads/2022/05/Bellingcat-Standards-and-Practices-2022.pdf>
+- Bellingcat, Principles for Data Collection: <https://www.bellingcat.com/app/uploads/2020/09/Principles-for-Data-Collection.pdf>
+- Bellingcat, "Notes from the Digital Field: Ethical Dilemmas in Open Source Research" (2023): <https://www.bellingcat.com/resources/2023/09/18/notes-from-the-digital-field-ethical-dilemmas-in-open-source-research/>
+- Bellingcat, "How to Maintain Mental Hygiene as an Open Source Researcher" (2022): <https://www.bellingcat.com/resources/2022/11/23/how-to-maintain-mental-hygiene-as-an-open-source-researcher/>
+- Data & Society, *The Oxygen of Amplification* (cited by Bellingcat; not read here)
 - Contemporaneous notes, SANS: <https://www.sans.org/white-papers/39185>
 - ISO/IEC 27037 is paywalled and was not read; it is cited only as the standard for identification, collection, acquisition and preservation.

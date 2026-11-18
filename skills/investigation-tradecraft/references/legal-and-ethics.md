@@ -11,6 +11,7 @@ Where investigations most often go wrong legally and ethically, drawn from priva
 - Notes, privilege and discoverability
 - Independence from the client
 - Conflicts of interest
+- Recording ethical decisions
 - Who the report is for
 - Cases and lessons
 - Sources
@@ -64,7 +65,12 @@ US examples:
 
 Black Cube's operatives used false identities to approach Rose McGowan and journalists. Separately, the firm's staff were convicted in Romania over an operation targeting the anti-corruption prosecutor.
 
-Using a persona to gain access is the human's decision, made with counsel where relevant. The record should show which persona was used and what it said.
+Using a persona to gain access is the human's decision, made with counsel where relevant. The record should show which persona was used and what it said. Bellingcat's standards are a useful bar for when it can be justified at all:
+- the investigation is targeted and in the wider public interest, not done lightly;
+- researchers are otherwise as open as they can be about who they are and why they're asking;
+- the persona doesn't draw in or interact with people who aren't targets.
+
+Bellingcat also treats information from an anonymous source only as a lead, to be confirmed by methods others can reproduce. The same applies to tips that arrive through a persona.
 
 ## Bought results don't launder the method
 
@@ -75,6 +81,8 @@ When a vendor, a contractor or the client supplies phone, bank, police-database 
 - **Operation Motorman.** The UK Information Commissioner's investigation found one investigator's files listed hundreds of journalists who had requested "blagged" personal data.
 
 Material like this is best treated as tainted until its route is known, and its origin recorded. A lawyer's reassurance doesn't change what was actually done.
+
+**The hard case.** Bellingcat and its partners identified the FSB team behind the 2020 poisoning of Alexey Navalny largely from phone records, flight manifests and registration data bought on Russia's black market. The case is often cited as a public-interest justification: the targets were state officers, the data was cross-checked against many other leaks, and the result was later corroborated. Even so, Bellingcat reportedly paid with researchers' own money rather than the foundation's, for legal reasons. In many jurisdictions, obtaining such records is an offence whoever the target (the UK's DPA s170, US pretexting statutes), and Russia itself opened a criminal case over the leak. Whether a case like that justifies the route is a decision for the human and counsel, never something to do on the way to an answer.
 
 ## Recording, interception and tracking
 
@@ -112,6 +120,12 @@ Reporting a finding the client didn't want is part of the job.
 
 Before starting, it helps to check whether the subject, the adverse party or a likely witness is, or was, a client or connected to a related matter. If so, the human decides whether to proceed. Material from one engagement isn't reused in another without authority.
 
+The same applies to the investigator: a personal or financial stake in the subject is disclosed to whoever is accountable for the work. Depending on the stake, it is disclosed in the report or the investigator steps aside.
+
+## Recording ethical decisions
+
+Bellingcat convenes an internal ethics committee when a researcher hits a dilemma, and logs each decision so later staff can use it as precedent. The smaller-scale version is to write each ethical call into the case log: what was weighed, what was decided and by whom. Examples include whether to publish a relative's details, show a geolocation, or follow a lead on a bystander. It makes the decision reviewable and keeps the next similar case consistent.
+
 ## Who the report is for
 
 Many legal and insurance clients want a fact report: what was found, where, when, and from which record, with conclusions left to them. For that audience, likelihood judgments are better placed in a separate, clearly labelled section, or left out. Surveillance reports in particular separate:
@@ -134,6 +148,9 @@ Words about character or state of mind ("reformed", "evasive", "suspicious") are
 
 ## Sources
 
+- Bellingcat, Editorial Standards & Practices (2022): <https://www.bellingcat.com/app/uploads/2022/05/Bellingcat-Standards-and-Practices-2022.pdf>
+- Bellingcat, "Hunting the Hunters: How We Identified Navalny's FSB Stalkers" (2020): <https://www.bellingcat.com/news/uk-and-europe/2020/12/14/navalny-fsb-methodology/>
+- Bellingcat, "Notes from the Digital Field" (ethics committee): <https://www.bellingcat.com/resources/2023/09/18/notes-from-the-digital-field-ethical-dilemmas-in-open-source-research/>
 - EPIC on the Amy Boyer case: <https://archive.epic.org/privacy/boyer>
 - EPIC on the DPPA: <https://epic.org/the-drivers-privacy-protection-act-dppa-and-the-privacy-of-your-state-motor-vehicle-record/>
 - *Remsburg v. Docusearch*: <https://caselaw.findlaw.com/court/nh-supreme-court/1876331.html> (holding confirmed via case summaries)
@@ -156,4 +173,5 @@ Words about character or state of mind ("reformed", "evasive", "suspicious") are
   - Black Cube: <https://www.thewrap.com/harvey-weinstein-paid-elite-private-investigators-info-accusers-journalists-report>, <https://www.timesofisrael.com/3-israelis-from-black-cube-intel-firm-given-suspended-sentence-in-romania/>
   - fact vs opinion in PI reports: <https://diligentiagroup.com/legal-investigation/private-investigators-fact-finders-or-opinion-givers/>
   - *US v. Nobles* and investigator notes: <https://law.com/thelegalintelligencer/2018/12/03/no-work-product-protection-for-notes-written-by-investigator-hired-by-counsel>
+  - Bellingcat's use of researchers' own funds for leaked data: <https://www.nationthailand.com/news/30401015>
   - The News of the World guilty pleas, the GPS tracker restrictions and the postal-forwarding limits rest on secondary summaries.

@@ -31,6 +31,11 @@ The failure modes that keep recurring, cases that illustrate them, and the habit
 | **Planted artefacts** | Adversary-controlled clues (strings, metadata, language, a claimed persona) steering attribution | Suspicion of anything the subject controls, corroboration of a different kind, and extra scrutiny for a clue that seems too good |
 | **Stale data in the present tense** | Passive DNS, old WHOIS or breach rows written up as current | Dating observations and checking live state |
 | **Broken negatives** | "Not found" from a search that couldn't have found it | A sanity test with a known-present term, and a note of what wasn't searched |
+| **Racing to be first** | Publishing an identification or analysis while a story is still breaking, before verification | Verification before speed. A shared name or a similar face is never enough to name someone (see the Bondi Junction, Allen and Boston cases) |
+| **Missing context for common events** | A routine event read as significant in a tense moment: planned burns on a fire-detection map, an ordinary private flight on a tracker | Knowing what normal looks like in that domain before reading meaning into an observation |
+| **Tool output as verdict** | A face-match score, a manipulation or AI-image detector, or a satellite artefact (clouds read as craters) taken as a conclusion | Knowing how the tool fails, and treating its output as one signal that needs context and other evidence |
+| **Cheerleading** | Research done for a cause that leaves out what the evidence doesn't show | Stating uncertainty and contrary findings, especially when holding a public position |
+| **Editing the evidence** | Trimming footage, adding a soundtrack, overlaying a watermark, compiling clips | Keeping and sharing the original. Watermarks break reverse search and soundtracks bury audio clues |
 | **Reach read as impact** | Engagement totals, or the fact that an operation happened, taken as proof that it worked | Asking what the operators wanted and whether that happened; rating spread with the Breakout Scale (`references/influence-operations.md`) |
 | **Crowd naming** | Passing on a name from unverified material | Reporting what is known with its confidence and limits rather than a name |
 
@@ -52,6 +57,8 @@ These patterns also fit privacy-minded innocent people. On their own they can't 
 | --- | --- | --- |
 | **Mayfield fingerprint (FBI, 2004)** | A database search returned an unusually similar print; examiners verified each other non-blind; Spanish police doubts were defended against rather than re-examined | The best match from a huge pool is expected to look close. Blind verification matters, and outside disagreement is a reason to go back to the raw data |
 | **Boston Marathon crowd-sleuthing (2013)** | Online forums matched faces in photos and named a missing student who was unrelated; the name spread before any check | Resemblance isn't identification, and a wrong name can't be recalled once it spreads |
+| **Bondi Junction (2024), Allen, Texas (2023)** | Online sleuths named innocent people as attackers on the strength of a shared name or a similar face | Speed is the usual cause; the harm to the person named is immediate |
+| **ABC News "Syria" footage (2019)** | A network aired gun-range footage from Kentucky as Turkish shelling, received from a trusted fixer | A trusted channel isn't verification; an independent second source and a search for earlier copies would have caught it |
 | **Charlottesville misidentification (2017)** | A man was named from one photo and a shirt; he was in another city at the time | Alibis and other disconfirming facts are often the quickest check |
 | **Richard Jewell (1996)** | A man who fit a profile stayed the focus for months without evidence tying him to the bomb | Profile fit isn't evidence; ruling someone in needs evidence as much as ruling them out |
 | **Olympic Destroyer (2018)** | Malware carried a build header copied from another group's samples; early attribution split three ways | Adversary-controlled artefacts can be planted. Internal consistency checks and TTPs tend to be more reliable than code similarity, and a perfect match deserves suspicion |
@@ -82,4 +89,6 @@ These patterns also fit privacy-minded innocent people. On their own they can't 
 - Charlottesville misidentification: <https://www.npr.org/sections/alltechconsidered/2017/08/17/543980653/kyle-quinn-hid-at-a-friend-s-house-after-being-misidentified-on-twitter-as-a-rac>
 - Olympic Destroyer: <https://securelist.com/the-devils-in-the-rich-header/84348/>, <https://securelist.com/olympicdestroyer-is-here-to-trick-the-industry/84295/>
 - Heuer, *Psychology of Intelligence Analysis*: <https://www.cia.gov/resources/csi/static/Pyschology-of-Intelligence-Analysis.pdf>
+- Bellingcat, "OSHIT: Seven Deadly Sins of Bad Open Source Research" (2024), source of the racing, context, tool, cheerleading and editing rows and the Bondi and Allen cases: <https://www.bellingcat.com/resources/2024/04/25/oshit-seven-deadly-sins-of-bad-open-source-research/>
+- Bellingcat, "Separating Fact from Fiction on Social Media in Times of Conflict" (2023), for the ABC case: <https://www.bellingcat.com/resources/2023/10/26/separating-fact-from-fiction-on-social-media-in-times-of-conflict/>
 - Houston rallies: Nimmo, "The Breakout Scale" (Brookings, 2020): <https://www.brookings.edu/wp-content/uploads/2020/09/Nimmo_influence_operations_PDF.pdf>

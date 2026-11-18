@@ -62,7 +62,7 @@ A running "doesn't fit" list kept alongside the findings is where the next break
 ## Getting unstuck
 
 - **Change the question.** "Who is X?" can become "who benefits?", "who had access?", or "what had to exist before this?"
-- **Work backwards from what must exist.** A payment needs a recipient, a domain a registrar, a photo a place, an account a sign-up address.
+- **Work backwards from what must exist.** A payment needs a recipient, a domain a registrar, a photo a place, an account a sign-up address. A surveillance team needs to travel. Bellingcat reasoned that officers trailing Navalny wouldn't share his flight but would arrive just before him and leave just after. Searching for that itinerary on parallel flights found them.
 - **Move to the environment.** Associates, followers, family, employers and other users of the same small platform often have weaker OpSec than the target. Looking at them carries a privacy cost for people who aren't subjects, so collection is best kept to what the question needs.
 - **Look at the gaps in the timeline.** Silent periods, the last activity before a deletion, the first appearance of a persona, and the persona that predates the one you know.
 - **Who else would know?** Communities, former colleagues, mailing lists, local news, court records, trade registries.
@@ -108,5 +108,6 @@ Pivots generate leads rather than proof. Those marked **active** can notify the 
 
 - CIA, *A Tradecraft Primer* (2009): brainstorming, what-if and outside-in steps. <https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf>
 - Klein, insight's three paths: <https://www.gary-klein.com/insight>. Secondary summary: <https://fs.blog/2013/09/the-remarkable-ways-we-gain-insights/>
+- Bellingcat, "Hunting the Hunters" (parallel-itinerary reasoning): <https://www.bellingcat.com/news/uk-and-europe/2020/12/14/navalny-fsb-methodology/>
 - Bellingcat OSINT toolkit, Strava page: <https://bellingcat.gitbook.io/toolkit/more/all-tools/strava>
 - Starbursting, morphological analysis and red hat come from Heuer & Pherson, *Structured Analytic Techniques for Intelligence Analysis*, described from memory and not checked against the book here. The inversion, first-principles and pivot rows other than Strava are practitioner knowledge without a primary citation.

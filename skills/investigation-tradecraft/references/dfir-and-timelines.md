@@ -59,6 +59,7 @@ The traces of deletion are often more visible than the deleted thing. They are f
 - Stating the precision (exact spot, street, town, region) and what would falsify it makes the claim checkable.
 - Reference imagery (satellite, street-level) is dated. Its capture date, and what may have changed since, affects the match.
 - Image metadata GPS can be absent, stripped, spoofed or wrong. It is a lead to check visually, not a location.
+- **A geolocation can expose the person who filmed.** Footage shot from a window places the filmer at that window. Publishing the exact spot of a video recorded in occupied or hostile territory, or from an activist's home, can lead the authorities to them. The finding can be stated at a coarser precision, or held back.
 - Images that may show a child stay out of third-party services (see `SKILL.md`).
 
 ## Chronolocation
@@ -74,4 +75,5 @@ The traces of deletion are often more visible than the deleted thing. They are f
 - ACPO Good Practice Guide for Digital Evidence: <https://www.digital-detective.net/acpo-good-practice-guide-for-digital-evidence/>
 - NIST SP 800-86: <https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf>
 - Berkeley Protocol, verification chapter (geolocation and chronolocation as authentication methods): <https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf>
-- The timestamp, anti-forensics and geolocation points are standard practitioner knowledge, summarised here without a single primary source.
+- Bellingcat, Principles for Data Collection (geolocation exposing the filmer): <https://www.bellingcat.com/app/uploads/2020/09/Principles-for-Data-Collection.pdf>
+- The timestamp, anti-forensics and geolocation points are otherwise standard practitioner knowledge, summarised here without a single primary source.
