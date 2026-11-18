@@ -184,11 +184,11 @@ A subagent knows only its brief, and an agent given your hypothesis tends to han
 | Checking your own reasoning; a conclusion feels obvious; about to clear or name someone | `references/bias-and-failures.md` |
 | Capturing evidence; keeping a log; OpSec; harmful content and reviewer wellbeing; leaked data; deciding what to publish; writing a report, referral or takedown; correcting an error | `references/evidence-and-reporting.md` |
 | Device or log forensics; building a timeline; geolocating or chronolocating media | `references/dfir-and-timelines.md` |
-| Checking a broker or database hit against the original record; locating a person; company ownership, nominees, sanctions, adverse media; scoping a client job; preparing for interviews or surveillance | `references/people-and-records.md` |
+| Checking a broker or database hit against the original record; locating a person; company ownership, nominees, sanctions, adverse media; working a corporate or financial leak; scoping a client job; preparing for interviews or surveillance | `references/people-and-records.md` |
 | A locate request; using regulated data (vehicle, credit, phone, financial); personas or pretexts; records from a vendor or client; recording or tracking; notes that may be discoverable; client pressure or conflicts; writing a fact report | `references/legal-and-ethics.md` |
 
 ## Cautions
 
 - This is method, not law. Collection, retention, leaked-data and reporting rules differ by jurisdiction.
-- The tier scheme and selector weights come from working practice, not a published standard. ICD 203, the Berkeley Protocol, ACPO, Heuer, and the DFRLab and Bellingcat material are cited from primary texts; most items read only through secondary sources are marked in the reference files.
+- The tier scheme and selector weights come from working practice, not a published standard. ICD 203, the Berkeley Protocol, ACPO, Heuer, and the DFRLab, Bellingcat and ICIJ material are cited from primary texts; most items read only through secondary sources are marked in the reference files.
 - Project schemas (where findings go, which tags to use) belong in the project's own instructions. This skill covers the reasoning behind them.

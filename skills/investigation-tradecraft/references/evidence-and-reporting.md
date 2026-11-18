@@ -96,6 +96,12 @@ Logs and drafts may be read by opposing counsel or the subject in litigation, so
 - **Legality varies.** Possessing or using some leaked or hacked data is unlawful in some jurisdictions; that is the human's call.
 - **Custody.** A note of how the data arrived (purchased, downloaded from a forum, an unsolicited contribution, a provider lookup) belongs with it.
 - **Weight.** Material with custody problems works best as a lead until it is authenticated or independently confirmed. Telling a recipient where a lead originally came from is generally better than hiding it, since they may need to know.
+- **What leaves the team.** ICIJ's practice with its leaks is a useful default:
+  - no raw documents or personal data in bulk;
+  - no bank account details, emails, passports or phone numbers;
+  - no reporting on people in the data who carry no public interest, such as private professionals and small-business owners.
+
+  What is published is the finding and the minimum record needed to support it. See `references/people-and-records.md` for working a leak.
 
 ## Data minimisation
 
@@ -167,6 +173,7 @@ When a shared finding turns out wrong, a visible correction (the amendment, its 
 - Bellingcat, Principles for Data Collection: <https://www.bellingcat.com/app/uploads/2020/09/Principles-for-Data-Collection.pdf>
 - Bellingcat, "Notes from the Digital Field: Ethical Dilemmas in Open Source Research" (2023): <https://www.bellingcat.com/resources/2023/09/18/notes-from-the-digital-field-ethical-dilemmas-in-open-source-research/>
 - Bellingcat, "How to Maintain Mental Hygiene as an Open Source Researcher" (2022): <https://www.bellingcat.com/resources/2022/11/23/how-to-maintain-mental-hygiene-as-an-open-source-researcher/>
+- ICIJ Offshore Leaks, about (publication limits): <https://offshoreleaks.icij.org/pages/about>; Pandora Papers FAQ and methodology: <https://www.icij.org/investigations/pandora-papers/frequently-asked-questions-about-the-pandora-papers-and-icij/>, <https://www.icij.org/investigations/pandora-papers/about-pandora-papers-leak-dataset/>
 - Data & Society, *The Oxygen of Amplification* (cited by Bellingcat; not read here)
 - Contemporaneous notes, SANS: <https://www.sans.org/white-papers/39185>
 - ISO/IEC 27037 is paywalled and was not read; it is cited only as the standard for identification, collection, acquisition and preservation.

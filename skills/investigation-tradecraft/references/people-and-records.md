@@ -7,6 +7,7 @@ The records-and-people side of investigation, as private investigators and due-d
 - Matching a record to a person
 - Locating someone
 - Ownership, nominees and sanctions
+- Working a leak
 - Adverse media and litigation
 - Scoping from the decision
 - Desk work before interviews
@@ -70,7 +71,18 @@ A company filing shows who was declared, not who controls the company.
   - holdings of blocked persons are added together;
   - the test is ownership, not control;
   - OFAC publishes no list of the entities the rule captures.
-- **A leak database entry is a lead, not wrongdoing.** Offshore Leaks and similar databases show that an entity or person appeared in the material. The name still needs the identifier discipline above.
+- **A leak database entry is a lead, not wrongdoing.** Offshore Leaks and similar databases show that an entity or person appeared in the material. The name still needs the identifier discipline above. In ICIJ's words, "there are legitimate uses for offshore companies and trusts."
+
+## Working a leak
+
+Large leaks of corporate or financial records, such as the Panama, Paradise and Pandora Papers, carry their own traps. ICIJ's practice:
+
+- **Why is this name here?** Providers keep due-diligence material on clients and prospects: World-Check printouts, news clippings, Wikipedia pages. A name can appear because the provider researched the person, not because they were a client. ICIJ tagged such files so reporters could exclude them. Checking what kind of document a hit sits in comes before reading anything into it.
+- **Names are as typed.** Offshore Leaks publishes names exactly as they appear in the records, misspellings included. Variants, wildcards and fuzzy matching (`Allaw*`, `Allawi~2`) find what an exact search misses. The same person or company can appear more than once, even within one leak.
+- **Companies hide people.** A company listed as shareholder of another company or a trust is often how the human owner is obscured. Following the chain to a natural person, or noting where it stops, is the finding.
+- **Each dataset has a period.** Records describe the time they were created, and roles change. A gap in ownership dates or jurisdiction is common, and is an open question, not a fact to fill in.
+- **The source changes the meaning.** Some leaked material came from offshore service providers, some from public company registries. Appearing in a registry extract doesn't mean an offshore provider was used.
+- **From hit to identification.** ICIJ found candidates by matching the leak against reference lists: sanctions lists, earlier leaks, company registries, rich lists and lists of politicians. Identifiers in the files, passport details among them, helped tie each record to a person. Each match was then confirmed against independent records (compliance databases, OpenCorporates, property records), false positives were discarded, and the results went through two rounds of fact-checking. Only people who passed were named, though ICIJ said the files likely held more.
 
 ## Adverse media and litigation
 
@@ -117,6 +129,8 @@ Whether to go into the field is the human's decision. A lot of what makes survei
 - FCRA §1681k, public-record information: <https://www.law.cornell.edu/uscode/text/15/1681k>
 - OFAC 50% rule FAQs: <https://ofac.treasury.gov/faqs/topic/1521>
 - ICIJ, how the nominee trick is done: <https://www.icij.org/investigations/offshore/how-nominee-trick-done/>; Offshore Leaks usage notes: <https://offshoreleaks.icij.org/pages/howtouse>
+- ICIJ, Pandora Papers data methodology: <https://www.icij.org/investigations/pandora-papers/about-pandora-papers-leak-dataset/>
+- ICIJ Offshore Leaks, about, how to use and disclaimer: <https://offshoreleaks.icij.org/pages/about>, <https://offshoreleaks.icij.org/pages/howtouse>, <https://offshoreleaks.icij.org/pages/disclaimer>
 - Companies House identity verification: <https://www.gov.uk/government/news/companies-house-confirms-identity-verification-rollout-from-18-november-2025>
 - College of Policing, investigative interviewing (PEACE): <https://www.app.college.police.uk/app-content/investigations/investigative-interviewing> (not fetched; stage names confirmed through secondary sources)
 - Secondary or practitioner sources (not primary):

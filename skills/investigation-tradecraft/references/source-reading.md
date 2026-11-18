@@ -77,6 +77,13 @@ Volume is not confidence. Two hundred rows that trace to one scraped source are 
 - counting by distinct origin rather than by row gives a truer picture;
 - the rows that don't fit the pattern are often worth reading before summarising the ones that do (see "Triage without burying the outlier" in `SKILL.md`).
 
+A leak or scrape is a sample shaped by who leaked it and which systems it came from, not a census.
+- **What it lacks says something about the leak.** The Pandora Papers held few American clients because of which providers leaked, not because Americans avoid offshore structures. ICIJ called it "the luck of the leak."
+- **Size isn't coverage.** The FinCEN Files were under 0.02% of the suspicious activity reports filed in the period, and ICIJ said they may not be representative.
+- **Claims about patterns need the scope.** "In this leak" or "in these providers' files", not "offshore" or "banks" in general.
+
+A name in a document also isn't necessarily the document's subject. Leaked files hold research about people as well as records of them: due-diligence printouts, watchlist results, press clippings. Checking which kind a hit sits in is the leak version of checking whose words a quote is.
+
 ## Images and video
 
 The limits on media that may involve children or illegal content in `SKILL.md` apply throughout.
@@ -121,5 +128,7 @@ A subagent starts without any of this context. When delegating the reading of po
 - Bellingcat, "Advanced Guide on Verifying Video Content" (2017): <https://www.bellingcat.com/resources/2017/06/30/advanced-guide-verifying-video-content/>
 - Bellingcat, "Separating Fact from Fiction on Social Media in Times of Conflict" (2023): <https://www.bellingcat.com/resources/2023/10/26/separating-fact-from-fiction-on-social-media-in-times-of-conflict/>
 - Bellingcat, "OSHIT: Seven Deadly Sins of Bad Open Source Research" (2024): <https://www.bellingcat.com/resources/2024/04/25/oshit-seven-deadly-sins-of-bad-open-source-research/>
+- ICIJ, Pandora Papers data methodology: <https://www.icij.org/investigations/pandora-papers/about-pandora-papers-leak-dataset/>
+- ICIJ, "Suspicious activity reports, explained": <https://www.icij.org/investigations/fincen-files/suspicious-activity-reports-explained/>
 - Bellingcat, "Testing AI or Not" (2023): <https://www.bellingcat.com/resources/how-tos/2023/09/11/testing-ai-or-not-how-well-does-an-ai-image-detector-do-its-job/>
 - The other sections in this file are practitioner knowledge without a single primary source.

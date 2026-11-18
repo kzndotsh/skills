@@ -92,6 +92,7 @@ The ideas behind it are worth keeping even without the codes:
 - **"Cannot be judged" is a legitimate grade.** It is more honest than a guess.
 - **A good source doesn't make the information corroborated.** Corroboration means an independent source.
 - **Grades change.** Re-grade as new corroboration or contradiction arrives.
+- **A report of suspicion is not evidence of the thing suspected.** Bank suspicious activity reports, compliance flags and watchlist entries record that someone was concerned. ICIJ notes that a SAR "is not an accusation" and can't be used as direct evidence in court. They are often derivative, too: of 109 SARs filed by the Panama law firm Alcogal, 87 were written only after authorities or journalists had publicly named the client. A flag that repeats press coverage counts as that coverage, not as a new independent source.
 
 UK policing uses 3x5x2. Source grades are reliable, untested or not reliable. Information grades are:
 - known directly;
@@ -143,5 +144,6 @@ Not every note needs all of these. Anything a reader will act on usually does.
 - Kent, "Words of Estimative Probability": <https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf>
 - UK PHIA yardstick: <https://www.gov.uk/government/publications/explaining-uncertainty-in-uk-intelligence-assessment/explaining-uncertainty-in-uk-intelligence-assessment>
 - Admiralty code as reproduced in the MISP taxonomy: <https://github.com/MISP/misp-taxonomies/tree/main/admiralty-scale> (AJP-2.1 itself is not public)
+- ICIJ, "Suspicious activity reports, explained": <https://www.icij.org/investigations/fincen-files/suspicious-activity-reports-explained/>; Pandora Papers data methodology (Alcogal SARs): <https://www.icij.org/investigations/pandora-papers/about-pandora-papers-leak-dataset/>
 - DFRLab, FIAT Attribution Score (2020, reused for 2024): <https://dfrlab.org/2020/09/29/making-sense-of-foreign-interference-claims-on-the-eve-of-the-2020-u-s-election/>, <https://dfrlab.org/2024/10/23/dfrlab-launches-fiat-2024/>
 - The identity tier scheme comes from working practice, not a published standard.
