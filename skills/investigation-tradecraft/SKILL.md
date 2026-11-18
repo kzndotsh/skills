@@ -1,6 +1,6 @@
 ---
 name: investigation-tradecraft
-description: Analytic tradecraft for OSINT, cyber-threat and DFIR investigations - testing identity links and dismissals, competing hypotheses, confidence and source grading, provable negatives, lateral thinking, records and due diligence, evidence handling, timelines, legal and ethical limits, OpSec and defensible reporting. Use when locating a person, checking records or company ownership, attributing an account, alias or infrastructure to a person or group, deciding whether two identities are the same, ruling someone in or out, weighing breach, passive-DNS, WHOIS or scraped data, getting a stuck case moving, writing findings, an abuse report or a law-enforcement referral, or briefing subagents on investigative work.
+description: Analytic tradecraft for OSINT, cyber-threat and DFIR investigations - testing identity links and dismissals, competing hypotheses, confidence and source grading, provable negatives, lateral thinking, bots and influence operations, records and due diligence, evidence handling, timelines, legal and ethical limits, OpSec and defensible reporting. Use when locating a person, checking records or company ownership, attributing an account, alias or infrastructure to a person or group, deciding whether two identities are the same, ruling someone in or out, weighing breach, passive-DNS, WHOIS or scraped data, judging whether accounts are bots or a coordinated network, assessing someone else's attribution claim, getting a stuck case moving, writing findings, an abuse report or a law-enforcement referral, or briefing subagents on investigative work.
 ---
 
 # Investigation Tradecraft
@@ -136,6 +136,8 @@ An example judgment:
 
 > `acct-B` and `acct-D` are operated by the same person: `possible`. Likely (~65%). Moderate confidence: the decisive link, a shared recovery phone (breach rows 14 and 22), comes from one breach, and the posting-hour overlap (capture 3) is weak corroboration. Alternative: a family-shared phone, not yet ruled out. Ruling that out, or a second independent link, would move this to `probable`.
 
+An attribution that arrives already made (a vendor report, a government statement, a dossier) deserves grading like any other source; `references/confidence-and-sourcing.md` has a checklist for it.
+
 More on scales, source grading and writing judgments: `references/confidence-and-sourcing.md`.
 
 ## Reading sources
@@ -174,8 +176,9 @@ A subagent knows only its brief, and an agent given your hypothesis tends to han
 | Read when | File |
 | --- | --- |
 | Several hypotheses fit; taking over a case; one striking match drives the case; checking source quality; setting signposts | `references/analytic-techniques.md` |
-| Writing a likelihood or confidence statement; grading an identity claim or a source | `references/confidence-and-sourcing.md` |
+| Writing a likelihood or confidence statement; grading an identity claim or a source; grading an attribution someone else published | `references/confidence-and-sourcing.md` |
 | Weighing an email, password, username, IP, breach row or infrastructure overlap; merging clusters | `references/identity-attribution.md` |
+| Bots, botnets, coordinated networks; attributing an influence operation; judging how far it spread | `references/influence-operations.md` |
 | Quoting a subject; using passive or archived data; reporting a negative; reading a large or unfamiliar dump; briefing a subagent | `references/source-reading.md` |
 | Stuck; generating hypotheses or leads; choosing side-channel pivots | `references/lateral-thinking.md` |
 | Checking your own reasoning; a conclusion feels obvious; about to clear or name someone | `references/bias-and-failures.md` |
@@ -187,5 +190,5 @@ A subagent knows only its brief, and an agent given your hypothesis tends to han
 ## Cautions
 
 - This is method, not law. Collection, retention, leaked-data and reporting rules differ by jurisdiction.
-- The tier scheme and selector weights come from working practice, not a published standard. ICD 203, the Berkeley Protocol, ACPO and Heuer are cited from primary texts; most items read only through secondary sources are marked in the reference files.
+- The tier scheme and selector weights come from working practice, not a published standard. ICD 203, the Berkeley Protocol, ACPO, Heuer and the DFRLab material are cited from primary texts; most items read only through secondary sources are marked in the reference files.
 - Project schemas (where findings go, which tags to use) belong in the project's own instructions. This skill covers the reasoning behind them.

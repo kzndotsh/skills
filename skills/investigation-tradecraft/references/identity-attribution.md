@@ -127,7 +127,7 @@ Some ways of reading these signals:
 - **A chain is as strong as its weakest hop.** A pivot through a shared resource (a CDN IP, a bulk registrar, a common password) weakens everything downstream of it. Recording each hop makes that visible.
 - **Count independent chains by origin.** Three findings that trace back to one breach row are one chain.
 - **Time windows matter.** Domains expire and are re-registered; IPs are reallocated. A passive-DNS first-seen date means activity began no later than that date. It may have begun earlier, and it isn't a registration date.
-- **Accounts and people are different things.** Account age, activity hours and creation patterns help spot sock puppets and impersonators before an account's words are attributed to a person.
+- **Accounts and people are different things.** Account age, activity hours and creation patterns help spot sock puppets and impersonators before an account's words are attributed to a person. Bot and botnet indicators are in `references/influence-operations.md`.
 
 ## Sources
 

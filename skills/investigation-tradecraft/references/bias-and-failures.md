@@ -31,6 +31,7 @@ The failure modes that keep recurring, cases that illustrate them, and the habit
 | **Planted artefacts** | Adversary-controlled clues (strings, metadata, language, a claimed persona) steering attribution | Suspicion of anything the subject controls, corroboration of a different kind, and extra scrutiny for a clue that seems too good |
 | **Stale data in the present tense** | Passive DNS, old WHOIS or breach rows written up as current | Dating observations and checking live state |
 | **Broken negatives** | "Not found" from a search that couldn't have found it | A sanity test with a known-present term, and a note of what wasn't searched |
+| **Reach read as impact** | Engagement totals, or the fact that an operation happened, taken as proof that it worked | Asking what the operators wanted and whether that happened; rating spread with the Breakout Scale (`references/influence-operations.md`) |
 | **Crowd naming** | Passing on a name from unverified material | Reporting what is known with its confidence and limits rather than a name |
 
 ## Conspicuous absences
@@ -54,6 +55,7 @@ These patterns also fit privacy-minded innocent people. On their own they can't 
 | **Charlottesville misidentification (2017)** | A man was named from one photo and a shirt; he was in another city at the time | Alibis and other disconfirming facts are often the quickest check |
 | **Richard Jewell (1996)** | A man who fit a profile stayed the focus for months without evidence tying him to the bomb | Profile fit isn't evidence; ruling someone in needs evidence as much as ruling them out |
 | **Olympic Destroyer (2018)** | Malware carried a build header copied from another group's samples; early attribution split three ways | Adversary-controlled artefacts can be planted. Internal consistency checks and TTPs tend to be more reliable than code similarity, and a perfect match deserves suspicion |
+| **IRA Houston rallies (2016)** | A troll operation organised two opposing rallies; analysts first called it a success. Turnout was a few dozen and nobody was hurt | That an operation happened, however striking, isn't evidence it achieved anything |
 | **TV5Monde (2015)** | A claimed hacktivist persona was later attributed to a state group through infrastructure and tooling | A claim of responsibility shows someone wants credit, not who did it |
 
 ## Failure modes specific to AI agents
@@ -80,3 +82,4 @@ These patterns also fit privacy-minded innocent people. On their own they can't 
 - Charlottesville misidentification: <https://www.npr.org/sections/alltechconsidered/2017/08/17/543980653/kyle-quinn-hid-at-a-friend-s-house-after-being-misidentified-on-twitter-as-a-rac>
 - Olympic Destroyer: <https://securelist.com/the-devils-in-the-rich-header/84348/>, <https://securelist.com/olympicdestroyer-is-here-to-trick-the-industry/84295/>
 - Heuer, *Psychology of Intelligence Analysis*: <https://www.cia.gov/resources/csi/static/Pyschology-of-Intelligence-Analysis.pdf>
+- Houston rallies: Nimmo, "The Breakout Scale" (Brookings, 2020): <https://www.brookings.edu/wp-content/uploads/2020/09/Nimmo_influence_operations_PDF.pdf>

@@ -8,6 +8,7 @@ How analysts express how sure they are, how likely something is, and how far a s
 - Confidence levels
 - Grading identity claims
 - Grading sources and information separately
+- Grading someone else's attribution
 - What a well-formed judgment contains
 - Sources
 
@@ -101,6 +102,26 @@ UK policing uses 3x5x2. Source grades are reliable, untested or not reliable. In
 
 Handling codes are added on top. It labels sources and information the opposite way round from Admiralty, so mixing the two systems in one log causes errors. The College of Policing publishes the current wording.
 
+## Grading someone else's attribution
+
+Vendor reports, government statements, press stories and other researchers' dossiers often arrive with the attribution already made. DFRLab's Foreign Interference Attribution Tracker (FIAT) scores such claims against eighteen true-or-false checks in four groups:
+
+- **Credibility of the source.** It has no financial stake in the outcome, has diversified and transparent funding, doesn't strongly endorse a political ideology, has no tie to a political campaign, and hasn't promoted mis- or disinformation before.
+- **Objectivity.** It avoids biased, emotive or high-inference wording, its headline matches its content, and it separates facts from argument.
+- **Evidence.** It shows the methods, tactics and platforms; puts engagement and impact in context; names the actors responsible; explains their goal; and draws on information only the claimant could have, such as a platform's back-end data or classified material.
+- **Transparency.** It gives open access to the dataset or archived links to the assets, explains its method, can be replicated from open sources, acknowledges its limitations, and has been corroborated by a third party or an independent investigation.
+
+DFRLab treats 15 or more as especially reliable and 6 or fewer as needing careful scrutiny.
+
+How to use it:
+
+- **It is a checklist, not a probability.** A high score says the claim was made well, not that it is true.
+- **The checks pull against each other.** Information only the claimant holds earns a point under Evidence, but no outsider can replicate it. A government claim resting on classified material can score well while giving the reader nothing to check.
+- **The source checks are about incentives.** They don't replace grading the source's access and track record (Admiralty, above).
+- **The Transparency checks work on your own reports too.** Before something goes out: are the assets archived, the method explained, the result reproducible, the limits stated?
+
+DFRLab found that the claims with the most media impact were among the least transparent. Platform attributions were generally better evidenced than government ones, which often rested on evidence that couldn't be disclosed.
+
 ## What a well-formed judgment contains
 
 Analytic standards (ICD 203 in particular) converge on the same elements:
@@ -122,4 +143,5 @@ Not every note needs all of these. Anything a reader will act on usually does.
 - Kent, "Words of Estimative Probability": <https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf>
 - UK PHIA yardstick: <https://www.gov.uk/government/publications/explaining-uncertainty-in-uk-intelligence-assessment/explaining-uncertainty-in-uk-intelligence-assessment>
 - Admiralty code as reproduced in the MISP taxonomy: <https://github.com/MISP/misp-taxonomies/tree/main/admiralty-scale> (AJP-2.1 itself is not public)
+- DFRLab, FIAT Attribution Score (2020, reused for 2024): <https://dfrlab.org/2020/09/29/making-sense-of-foreign-interference-claims-on-the-eve-of-the-2020-u-s-election/>, <https://dfrlab.org/2024/10/23/dfrlab-launches-fiat-2024/>
 - The identity tier scheme comes from working practice, not a published standard.

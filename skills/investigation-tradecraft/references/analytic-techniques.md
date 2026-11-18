@@ -98,6 +98,7 @@ Context changes what examiners see. Forensic science's response:
 2. **Weigh context before using it.** Ask how biasing, how objective and how relevant it is. Context that is highly biasing and not relevant can be held back.
 3. **Bring context in deliberately, and note when.** If a conclusion changes after new context, that change and its cause are worth recording.
 4. **Verify blind.** A second examiner who has seen the first conclusion tends to agree with it, so that agreement isn't independent. A verifier given the evidence and the question, without the answer, gives a real second opinion.
+5. **Track agreement when categorising.** When cases are being sorted into categories, two coders working separately show which categories can be applied consistently. In DFRLab's disinformation codebook, coders agreed most on observable facts and least on technique and intent. Categories that independent coders can't agree on are better refined or dropped than relied on.
 
 The same applies to delegating to a subagent. Selectors and a question produce an independent check; the expected answer produces a confirmation.
 
@@ -106,6 +107,7 @@ The same applies to delegating to a subagent. Selectors and a question produce a
 - Heuer, *Psychology of Intelligence Analysis*, ch. 8 (ACH) and ch. 5, 10 (more information, anchoring): <https://www.cia.gov/resources/csi/static/Pyschology-of-Intelligence-Analysis.pdf>
 - CIA, *A Tradecraft Primer: Structured Analytic Techniques* (2009): <https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf>
 - Dror & Kukucka, Linear Sequential Unmasking–Expanded (2021): <https://pmc.ncbi.nlm.nih.gov/articles/PMC8866671/>
+- DFRLab and Jigsaw, *Dichotomies of Disinformation* codebook (inter-coder agreement): <https://github.com/DFRLab/Dichotomies-of-Disinformation>
 - ENFSI Guideline for Evaluative Reporting (likelihood ratios; written for forensic evaluation, not investigative work): <https://www.forensicinstitute.nl/news/news/2015/05/19/european-guideline-for-evaluative-reporting-in-forensic-science>
 - DOJ OIG, review of the FBI's handling of the Mayfield case: <https://oig.justice.gov/reports/review-fbis-handling-brandon-mayfield-case-unclassified-and-redacted>
 - Premortem and red hat are described from Heuer & Pherson, *Structured Analytic Techniques*, and Klein; not checked against the book here.

@@ -70,6 +70,7 @@ Logs and drafts may be read by opposing counsel or the subject in litigation, so
 - **Separate identities.** Investigation browsing kept apart from personal accounts, password managers and email avoids cross-contamination. Recording any research account used makes captures interpretable later.
 - **Third-party services see what you ask them.** Searches, reverse-image lookups, URL scanners and archive requests reveal your interest, and some services publish submissions. A narrower route is often available for sensitive names and private URLs.
 - **Terms of service and law.** Breaching a site's terms carries legal risk. That decision sits with the human.
+- **Exposure invites a response.** People and operations that get exposed often go after the researcher instead: doxxing, claims about funding, and old mistakes or associations held up as proof of bias. DFRLab's experience is that the best attacks build on a grain of truth. A visible method, archived evidence and prompt corrections are the defence, and so is keeping the investigator's own accounts and history out of the work.
 
 ## Harmful and illegal content
 
@@ -78,6 +79,7 @@ Logs and drafts may be read by opposing counsel or the subject in litigation, so
 - **Offender vocabulary is best sourced from the human or vetted LE and NGO references.** Building it by browsing offender spaces is not appropriate.
 - **In cases that may involve children or illegal content, media stays unfetched.** Record the URL or filename. The human decides on any specific item, except suspected CSAM, which stays unfetched whoever names it.
 - **Graphic material.** A warning and a text description usually serve better than surfacing it directly.
+- **Repeated exposure harms the people reviewing it.** Vicarious trauma builds up over time, and resilience doesn't stop it. Watching only what the finding needs, using stills or text descriptions rather than replaying video, and rotating who reviews it all limit the exposure. When work will involve graphic material, the human is better told in advance.
 
 ## Leaked and hacked data
 
@@ -133,5 +135,6 @@ When a shared finding turns out wrong, a visible correction (the amendment, its 
 - Bellingcat/GLAN/JA investigation manual: <https://www.bellingcat.com/app/uploads/2022/12/JA-Manual-for-PUBLICATION.pdf>
 - Verification Handbook (EJC): <https://datajournalism.com/read/handbook/verification-1/verifying-user-generated-content/3-verifying-user-generated-content>
 - CSAM handling guidance (CEOP): <https://www.ceopeducation.co.uk/professionals/blogs/what-to-do-if-you-come-across-child-sexual-abuse-material/>
+- DFRLab, 360/OS 2019 on ethical norms, graphic content and researchers as targets: <https://dfrlab.org/2019/06/22/360-os-2019-ethical-norms-and-methods-in-open-source-research/>, <https://www.atlanticcouncil.org/blogs/new-atlanticist/wanted-a-code-of-ethics-for-open-source-researchers>
 - Contemporaneous notes, SANS: <https://www.sans.org/white-papers/39185>
 - ISO/IEC 27037 is paywalled and was not read; it is cited only as the standard for identification, collection, acquisition and preservation.
