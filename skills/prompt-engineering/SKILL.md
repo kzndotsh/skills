@@ -56,7 +56,7 @@ Load only the file the task needs. Each starts with a table of contents.
 
 - Treat repo example outputs as illustrations, not benchmarks. Many came from retired models at temperature 1.
 - Known bugs in repo examples: the PAL date exemplar returns `today.strftime` instead of `later.strftime`; the self-consistency bagels exemplar lacks its "The answer is" line; the function-calling notebook double-encodes tool arguments. The reference files carry corrected notes.
-- Never `exec()` model output outside a sandbox (the PAL notebook does).
+- Never run model-generated code outside a sandbox (the PAL notebook does).
 - Several technique pages (DSP, GraphPrompts, Active-Prompt, ART, multimodal CoT, meta-prompting) are stubs. The reference sketches for them are tagged "(not in repo)".
 - Gaps in the guide: indirect prompt injection via tool output, MCP, structured outputs, evals, least-to-most, self-refine, chain-of-verification, chunking and reranking for RAG. Use current provider documentation for these.
 - Agent and context-engineering pages are one course's opinion and carry promo callouts. Their prompt examples contradict each other (subtask counts, schema types).
