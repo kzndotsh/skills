@@ -88,7 +88,7 @@ Misreadings:
 
 - https://arxiv.org/abs/2309.06180 (Kwon et al., SOSP 2023). 1.5 h.
 - Throughput is bounded by KV-cache memory. 13B on a 40GB A100: about 65% weights, about 30% KV cache.
-- KV per token = 2 × layers × hidden × bytes: OPT-13B FP16 = 2 × 40 × 5120 × 2 = 800 KB; a 2,048-token request is up to 1.6 GB.
+- KV per token = 2 × layers × n_kv_heads × head_dim × bytes (hidden replaces n_kv_heads × head_dim for plain multi-head attention): OPT-13B FP16 = 2 × 40 × 5120 × 2 = 800 KB; a 2,048-token request is up to 1.6 GB.
 - Prior systems reserved contiguous max-length chunks: only 20.4-38.2% of KV memory held real tokens.
 - PagedAttention: fixed blocks (default 16 tokens) mapped by a per-request block table, allocated on demand. Waste limited to each sequence's last block. Kernel is 20-26% slower than FasterTransformer's, outweighed by bigger batches.
 - Copy-on-write sharing: beam search saves 37.6-66.3% memory; shared prefixes give 1.67× (1-shot) to 3.58× (5-shot) throughput over Orca.

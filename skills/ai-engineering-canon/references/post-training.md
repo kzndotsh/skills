@@ -71,7 +71,7 @@ Use: default fine-tune. All linear layers, r 16-64, LR about 10× full-FT, moder
 - Didn't work: RL on small bases (7B dense, 16B MoE); process reward models (hard to define, hackable); MCTS.
 - Authors' limits: needs reliable verifiers; LLM-judge rewards generalise poorly to open writing; weak on software-engineering RL because evaluation is slow; few-shot prompting hurts.
 - Use: RL with verifiable rewards for math, code and logic; build the verifier first; needs a strong base. SFT for open-ended behaviour and readability. Watch length, language consistency, reward hacking.
-- Misreadings: R1-Zero still relies on pretraining and hand-written rules; final R1 uses SFT. The "$6M" figure is the V3 base, not R1. Emergence was on checkable tasks.
+- Misreadings: R1-Zero still relies on pretraining and hand-written rules; final R1 uses SFT. The "$6M" figure is the V3 base, not R1 `[unverified]`. Emergence was on checkable tasks.
 - Stale: GRPO normalisation has been critiqued and modified; AIME 2024 and older LiveCodeBench windows are saturated `[unverified]`.
 
 ## Choosing a method

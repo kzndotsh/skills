@@ -41,4 +41,4 @@ Sun: Chinchilla section 1-3, Hamel's evals post and field guide, InstructGPT sec
 
 ## What the list misses
 
-Retrieval and embeddings in depth (only Yan and Huyen cover them), safety and red-teaming, multimodal models, mixture-of-experts, quantisation, long-context methods, data curation beyond CS336 A4, and anything on cost and latency budgeting for products beyond Huyen ch. 9.
+Retrieval and embeddings in depth (only Yan and Huyen cover them), safety and red-teaming, multimodal models and mixture-of-experts in depth (CS336 touches both), quantisation, long-context methods, data curation beyond CS336 A4, and anything on cost and latency budgeting for products beyond Huyen ch. 9.
