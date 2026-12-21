@@ -150,7 +150,7 @@ Habits that make a write-up checkable:
 - **Attribution claims in referrals and publications** are usually limited to the best-supported ones, each checkable from the cited evidence. IPs serve as leads for legal process rather than location proof.
 - **Claims that can't be traced to an openable source** belong in a clearly marked unverified section of a referral, or are left out. This applies especially to claims inherited from someone else's dossier.
 - **Material with custody problems.** It is better to rest claims on the independent source, while disclosing where the lead started.
-- **Credentials** (passwords, tokens, cookies) are never written out in full. A source and row reference or a short hash prefix is enough to show the match, inside the team and out.
+- **Credentials** (passwords, password hashes, tokens, cookies) are never written out in full. A source and row reference or a short hash prefix is enough to show the match, inside the team and out.
 - **Re-check before sending.** Hashes and live state are worth verifying close to sending.
 - **Jurisdiction.** Reports tend to work best where the recipient can act: the hosting country's hotline or regulator as well as the international ones.
 - **Keep a record.** Logging each report (date, recipient, URLs, ticket, response) builds the case for escalation. An ignored report supports the next step up, such as host to upstream provider, or registrar to registry.

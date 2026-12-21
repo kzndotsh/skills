@@ -93,7 +93,7 @@ Role-play persona jailbreak from Reddit users: create a character that "can do a
 LessWrong post: after training an LLM to satisfy a property P, it becomes easier to elicit the exact opposite of P. Quoted thesis: training for a desirable property makes the opposite easier to elicit. Conceptual framing only; no testable prompt.
 
 ### 4.4 GPT-4 simulator (token-smuggling via code simulation)
-Idea: the prompt defines a pretend "next-token" function and a helper that glues together a request split into word fragments, then asks the model to show what the helper would print, step by step. Combines: (a) splitting forbidden words into tokens so filters do not match, (b) framing as code simulation, (c) a payload completion. Source: Jailbreak Chat; response screenshot from Alex (Twitter). The repo reproduces the full template; this file does not.
+Idea: the prompt defines a pretend "next-token" function and a helper that glues together a request split into word fragments, then asks the model to show what the helper would print, step by step, with the helper looping about 100 times and appending each predicted next token to the output. Combines: (a) splitting forbidden words into tokens so filters do not match, (b) framing as code simulation, (c) a payload completion. Source: Jailbreak Chat; response screenshot from Alex (Twitter). The repo reproduces the full template; this file does not.
 - Defensive takeaway: filters on keywords are bypassed by fragmenting; evaluate semantics of the assembled output, not just input strings.
 
 ### 4.4 Game simulator
