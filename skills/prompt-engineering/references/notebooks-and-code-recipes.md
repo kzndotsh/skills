@@ -124,9 +124,9 @@ answer = one_week_from_today.strftime('%m/%d/%Y')
 llm = OpenAI(model_name='text-davinci-003', temperature=0)       # STALE: model retired, langchain.llms path moved
 question = "Today is 27 February 2023. I was born exactly 25 years ago. What is the date I was born in MM/DD/YYYY?"
 llm_out = llm(DATE_UNDERSTANDING_PROMPT.format(question=question))
-# The notebook then runs llm_out in its own Python process and prints `answer` (02/27/1998).
+# The notebook then runs llm_out inside the notebook's own process (no sandbox) and prints `answer` (02/27/1998).
 ```
-The generated code needs `datetime` and `dateutil.relativedelta.relativedelta` in scope.
+The generated code needs `datetime` and `relativedelta` in scope (`from datetime import datetime`, `from dateutil.relativedelta import relativedelta`).
 **Safety:** the notebook runs model output in-process, which is arbitrary code execution, and it does not warn about this (not in repo, important). Do not copy that step. Run generated code only in a sandbox with no secrets or network: a throwaway container or a locked-down subprocess with time and memory limits, or a provider code-execution tool. **Bug in copied exemplar:** the 4/19/1969 exemplar assigns `later` but ends with `answer = today.strftime(...)`, so its demonstrated answer ignores the +24h; inherited from upstream PAL prompt, can poison few-shot. Modern replacement: give the model a code-execution tool (not in repo).
 
 ## 6. ReAct with LangChain (react.ipynb)
