@@ -124,10 +124,10 @@ answer = one_week_from_today.strftime('%m/%d/%Y')
 llm = OpenAI(model_name='text-davinci-003', temperature=0)       # STALE: model retired, langchain.llms path moved
 question = "Today is 27 February 2023. I was born exactly 25 years ago. What is the date I was born in MM/DD/YYYY?"
 llm_out = llm(DATE_UNDERSTANDING_PROMPT.format(question=question))
-exec(llm_out); print(answer)                                     # 02/27/1998
+# The notebook then runs llm_out in its own Python process and prints `answer` (02/27/1998).
 ```
-Imports needed in the exec namespace: `from datetime import datetime`, `from dateutil.relativedelta import relativedelta`.
-**Safety:** `exec` on model output is arbitrary code execution; sandbox it (subprocess with limits, container, restricted namespace). Notebook does not warn (not in repo, important). **Bug in copied exemplar:** the 4/19/1969 exemplar assigns `later` but ends with `answer = today.strftime(...)`, so its demonstrated answer ignores the +24h; inherited from upstream PAL prompt, can poison few-shot. Modern replacement: give the model a code-execution tool (not in repo).
+The generated code needs `datetime` and `dateutil.relativedelta.relativedelta` in scope.
+**Safety:** the notebook runs model output in-process, which is arbitrary code execution, and it does not warn about this (not in repo, important). Do not copy that step. Run generated code only in a sandbox with no secrets or network: a throwaway container or a locked-down subprocess with time and memory limits, or a provider code-execution tool. **Bug in copied exemplar:** the 4/19/1969 exemplar assigns `later` but ends with `answer = today.strftime(...)`, so its demonstrated answer ignores the +24h; inherited from upstream PAL prompt, can poison few-shot. Modern replacement: give the model a code-execution tool (not in repo).
 
 ## 6. ReAct with LangChain (react.ipynb)
 ```python
@@ -294,6 +294,6 @@ Reasoning prompt reused: `The odd numbers in this group add up to an even number
 - No notebook pins library versions; every notebook runs `pip install --upgrade` so they are now broken in several places (see table).
 - Missing files referenced: `../data/ml-potw-10232023.csv`, `weekly-ai-papers.txt`.
 - Notebook outputs include a local path (`/Users/elvissaravia/opt/miniconda3/...`) and example API object ids; no secrets seen. API keys are read from `.env`; cells never print keys.
-- `exec(llm_out)` without sandbox in PAL.
+- PAL runs model output in-process with no sandbox.
 - Several demonstrated "successes" are weak (Offensive label, RAG title paraphrases).
 - Repo gaps: no notebook for Claude/Anthropic SDK, structured outputs, evals, agent frameworks, prompt caching in Anthropic/OpenAI.

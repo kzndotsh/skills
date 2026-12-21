@@ -284,9 +284,9 @@ one_week_from_today = today + relativedelta(weeks=1)
 # The answer formatted with %m/%d/%Y is
 one_week_from_today.strftime('%m/%d/%Y')
 ```
-Run: `llm_out = llm(PROMPT.format(question=question)); exec(llm_out); print(born)`. Question `Today is 27 February 2023. I was born exactly 25 years ago...` -> code -> `02/27/1998`.
+Run: the repo sends `PROMPT.format(question=question)` to the model, runs the returned code in-process, and prints `born`. Question `Today is 27 February 2023. I was born exactly 25 years ago...` -> code -> `02/27/1998`.
 - **Setup used**: LangChain `OpenAI(model_name='text-davinci-003', temperature=0)`, deterministic.
-- **Caveats**: `exec` of model-generated code is dangerous; sandbox it (not in repo). Repo's exemplar 4 has a bug: ends with `today.strftime` instead of `later.strftime`. Model-specific imports are deprecated (see audit).
+- **Caveats**: running model-generated code in-process is arbitrary code execution; use a sandbox or a code-execution tool (not in repo). Repo's exemplar 4 has a bug: ends with `today.strftime` instead of `later.strftime`. Model-specific imports are deprecated (see audit).
 
 ## 15. ReAct
 Source: `react.en.mdx`; Yao et al. 2022 (2210.03629).

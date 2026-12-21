@@ -32,7 +32,7 @@ Concepts (zero/few-shot, CoT, self-consistency, chaining, RAG, ReAct, injection 
 - Function-calling notebook double-encodes tool arguments.
 - Context-caching notebook: wait loop assigns an unused variable; TTL comment says 5 min, code uses 15.
 - Mixtral notebook: `safe_mode` defined but unused. Code Llama "infilling" isn't infilling.
-- PAL notebook runs `exec()` on model output with no sandbox.
+- PAL notebook runs model output in-process with no sandbox.
 - Lecture slides: odd-number few-shot slide answers True (correct is False); zero-shot CoT apples slide self-contradicts.
 - Legacy wine-review NER example: invalid JSON, unreliable offsets.
 - Agents guide: Search Planner prompt says 2 subtasks while the deep-dive says 3 and the case study says 3-5; sample JSON has `priority: 1.2` against a declared int.
