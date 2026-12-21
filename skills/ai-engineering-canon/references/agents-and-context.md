@@ -18,7 +18,7 @@ Sources 17-21. Read 2026-12-20. `[unverified]` marks background knowledge not ch
 - Planning: chain-of-thought, Tree of Thoughts, LLM+P (hand off to a classical PDDL planner). Reflection: ReAct, Reflexion (hallucination was the more common failure in AlfWorld), Chain of Hindsight.
 - Memory: short-term is the context window; long-term is an external vector store with approximate nearest-neighbour search (HNSW, FAISS, ScaNN).
 - Tools: MRKL routing, Toolformer, HuggingGPT, API-Bank.
-- Generative Agents' memory retrieval scores recency × importance × relevance: a reusable pattern.
+- Generative Agents' memory retrieval is a weighted sum of normalised recency, importance and relevance scores: a reusable pattern.
 - Challenges named: finite context, long-horizon planning and error recovery, unreliable natural-language interfaces.
 - Use for vocabulary only. Predates native function calling, MCP, long context and reasoning models `[unverified]`.
 
@@ -70,7 +70,7 @@ Sources 17-21. Read 2026-12-20. `[unverified]` marks background knowledge not ch
 ## 21. Model Context Protocol spec
 
 - https://modelcontextprotocol.io/specification/2026-07-28/ (index at /llms.txt). Revisions: 2024-11-05, 2025-03-26, 2025-06-18, 2025-11-25, 2026-07-28 (current as of 2026-12-20). Check for newer before answering.
-- Roles: a host runs many clients, each 1:1 with a server over JSON-RPC. Servers cannot see the whole conversation or other servers.
+- Roles: a host runs many clients, each 1:1 with a server over JSON-RPC. Servers should not see the whole conversation or other servers; the host enforces this, so restrict what it sends, including tool arguments.
 - Server primitives: tools (model-controlled; `tools/list`, `tools/call`; input and output schemas; hosts SHOULD let a human deny calls), resources (application-controlled, URI-addressed), prompts (user-controlled templates). Client primitives: elicitation (form mode for structured data; URL mode for sensitive flows; credentials MUST NOT go through form mode), plus sampling and roots (now deprecated).
 - Transports: stdio (local, credentials from env) and Streamable HTTP (one endpoint, each message a POST, response JSON or request-scoped SSE; validate Origin; bind localhost locally). HTTP+SSE is deprecated.
 - Authorization (HTTP, optional): server is an OAuth 2.1 resource server publishing Protected Resource Metadata (RFC 9728); PKCE; RFC 8707 resource indicators; step-up scopes via `WWW-Authenticate`. Registration preference: Client ID Metadata Documents, then pre-registration; Dynamic Client Registration deprecated.
