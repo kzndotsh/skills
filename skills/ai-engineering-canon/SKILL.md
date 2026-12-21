@@ -8,7 +8,7 @@ license: MIT
 
 A study companion and fact sheet for a popular 24-item AI engineering reading list (Suraj Sharma on X, 2026-12-20). Every source was read on 2026-12-20; the reference files hold the figures, practical takeaways, common misreadings and what has gone stale. This skill does not hold the source texts. Fetch a source when the user needs more than the notes give.
 
-**Trust levels.** Figures in the reference files come from the fetched source unless tagged `[unverified]`, which marks background knowledge the reader did not check. Some sources were only partly read; each file ends with a "Not read" list. Say so when an answer depends on a gap.
+**Trust levels.** Figures in the reference files come from the fetched source unless tagged `[unverified]`, which marks background knowledge the reader did not check. A second pass the same day read in full the sources first seen only as excerpts. What still could not be read (videos without transcripts, paywalled chapters, some appendices) is in the "Not read" list at the end of each file. Say so when an answer depends on a gap.
 
 ## Workflow
 
@@ -64,8 +64,8 @@ A study companion and fact sheet for a popular 24-item AI engineering reading li
 | Workflow or agent | Single call with retrieval and examples first. Known steps: workflow (chain, route, parallelize, orchestrator-workers, evaluator-optimizer). Unknown step count: agent loop with ground truth each step, iteration cap, sandbox. | Building Effective Agents |
 | Tool design | Spend more time on tools than on the prompt. Bounded outputs, absolute paths, validated edits (lint before accept), no overlapping tools. | Building Effective Agents, SWE-agent |
 | Context management | Smallest set of high-signal tokens. Just-in-time retrieval by handle; tool-result clearing, then compaction; notes file for long tasks; subagents return 1-2k token summaries. | Context engineering |
-| Evals | Assertions in CI first, then trace review with binary pass/fail and critiques, then A/B. Error analysis before metrics. Align any LLM judge to one domain expert and report precision/recall. | Hamel |
-| Benchmark claims | Name split, harness, scaffold, model, cost. Public benchmarks screen out bad models; they don't pick yours. SWE-bench Verified is contaminated as of 2026. | SWE-bench critiques, Huyen |
+| Evals | Assertions in CI first, then trace review with binary pass/fail and critiques, then A/B. Error analysis before metrics. Align any LLM judge to one domain expert on a held-out test split and report true positive and true negative rates, not raw agreement. | Hamel |
+| Benchmark claims | Name split, harness, scaffold, model, cost. Public benchmarks screen out bad models; they don't pick yours. SWE-bench Verified is contaminated and has flawed tests as of 2026; OpenAI moved to SWE-bench Pro. | SWE-bench critiques, Huyen |
 | Bet on scale | Prefer methods that improve with more compute, data or search over hand-coded heuristics, on long horizons. Not a rule against shipping engineering. | Bitter Lesson |
 
 ## Neighbouring skills
@@ -76,7 +76,7 @@ A study companion and fact sheet for a popular 24-item AI engineering reading li
 ## Cautions
 
 - Several readings are dated and their authors say so: nanoGPT is deprecated in favour of nanochat (Nov 2025); Building Effective Agents carries a banner that its tooling landscape changed; Alammar points to newer material for MQA and RoPE; LoRA's attention-only recipe was overturned; OpenAI stopped reporting SWE-bench Verified (Feb 2026).
-- The Sutskever list was never published. The 26 items in the reconstruction are community-sourced, and the "90% of what matters" quote is secondhand.
+- The Sutskever list was never published. The 27 circulating items come from an arc.net folder shared in 2024 that Sutskever never confirmed (aman.ai reconstructs 26, missing The Annotated Transformer), and the "90% of what matters" quote is secondhand.
 - MCP 2026-07-28 is a breaking revision (stateless, no initialize, `server/discover`, sampling/roots/logging deprecated). Most tutorials describe older revisions.
 - Headline numbers (InstructGPT 1.3B beating 175B, DPO beating PPO, R1 benchmark scores) are conditional on their setup. `references/misreadings.md` lists the common overreadings.
 - The reading list is light on retrieval, safety and multimodal work. Say so if the user treats it as complete.
