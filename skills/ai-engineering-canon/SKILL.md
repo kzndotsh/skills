@@ -56,7 +56,7 @@ A study companion and fact sheet for a popular 24-item AI engineering reading li
 |---|---|---|
 | Training compute | C ≈ 6·N·D FLOPs (N params, D tokens). Divide by peak FLOPs × MFU (40-60%) for GPU time. | Kaplan, Chinchilla, llm.c |
 | Model size vs tokens | Compute-optimal for training only: scale N and D equally, about 20 tokens per parameter. If the model will be served a lot, train a smaller model on far more tokens. | Chinchilla |
-| KV-cache memory | bytes per token ≈ 2 × layers × hidden × bytes per value (800 KB/token for OPT-13B FP16). GQA/MQA models are smaller `[unverified]`. | vLLM |
+| KV-cache memory | bytes per token ≈ 2 × layers × n_kv_heads × head_dim × bytes per value. For plain multi-head attention n_kv_heads × head_dim = hidden (800 KB/token for OPT-13B FP16); GQA/MQA shrink it by the query-to-KV head ratio. | vLLM |
 | Long context cost | FlashAttention makes attention memory O(N) but compute stays O(N²). Context is limited by KV cache and quality (context rot), not the attention matrix. | FlashAttention, context engineering |
 | Prompt, RAG or fine-tune | Prompt first, retrieval for knowledge, fine-tune for behaviour, format, style or latency. Fine-tune only once prompt and RAG failure modes are understood. | Huyen, Yan, Hamel |
 | LoRA recipe | All linear layers (not attention-only), LR about 10× full fine-tuning, moderate batch. Matches full FT unless data exceeds adapter capacity. Rank 1 is enough for RL. | LoRA Without Regret |

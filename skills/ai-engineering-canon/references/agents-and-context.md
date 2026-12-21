@@ -78,14 +78,14 @@ Sources 17-21. Read 2026-12-20. `[unverified]` marks background knowledge not ch
 Changes by revision:
 - 2025-06-18: JSON-RPC batching removed; structured tool output; elicitation; resource links; `MCP-Protocol-Version` header; servers as OAuth resource servers.
 - 2025-11-25: URL-mode elicitation; tool calling inside sampling; Client ID Metadata Documents; experimental tasks; input validation errors returned as tool errors so models self-correct; JSON Schema 2020-12.
-- 2026-07-28 (breaking): sessions, `Mcp-Session-Id` and the `initialize` handshake removed, so the protocol is stateless; each request carries version and capabilities; new required `server/discover`; Multi Round-Trip Requests replace server-initiated requests (server returns `resultType: "input_required"` with `inputRequests` and opaque `requestState`, client retries with `inputResponses`); tasks moved to an extension; `subscriptions/listen` replaces the GET stream; deterministic `tools/list` order (helps prompt caching); required `Mcp-Method` and `Mcp-Name` headers; SSE resumability removed.
+- 2026-07-28 (breaking): sessions, `Mcp-Session-Id` and the `initialize` handshake removed, so the protocol is stateless; each request carries version and capabilities; servers must implement the new `server/discover` (clients need not call it before other requests); Multi Round-Trip Requests replace server-initiated requests (server returns `resultType: "input_required"` with `inputRequests` and opaque `requestState`, client retries with `inputResponses`); tasks moved to an extension; `subscriptions/listen` replaces the GET stream; deterministic `tools/list` order (helps prompt caching); required `Mcp-Method` and `Mcp-Name` headers; SSE resumability removed.
 - Deprecated in 2026-07-28 (12-month minimum window): roots, sampling, logging, HTTP+SSE, Dynamic Client Registration.
 
 Use:
 - New servers: Streamable HTTP, stateless, explicit server-minted handles for cross-call state, OAuth via resource metadata, least-privilege scopes.
 - Don't build on sampling, roots or logging: pass paths as tool params, call model APIs directly, log to stderr or OpenTelemetry.
 - Clients must handle both eras: older servers still use initialize and sessions.
-- Every connected server's tool list lands in context, so tool bloat (source 20) applies.
+- Unless the host filters or defers tools, every connected server's tool list lands in context, so tool bloat (source 20) applies.
 
 Misreadings: MCP is not tools-only. It is no longer session-based. Human approval is a host SHOULD, not enforced on the wire. Most tutorials describe 2024-11-05 or 2025-03-26.
 

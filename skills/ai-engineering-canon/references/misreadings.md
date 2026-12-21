@@ -18,7 +18,7 @@ One line per claim. Check here before repeating a headline from the list. Detail
 | Train every model at 20 tokens per parameter | That is the training-compute optimum; served models are trained much longer. |
 | Kaplan said bigger models always win | It gave a compute-optimal allocation, later corrected by Chinchilla. |
 | FlashAttention makes attention linear | Memory is O(N); compute stays O(N²). |
-| vLLM is 2-4× faster | Throughput at equal latency vs 2023 baselines; per-token speed is unchanged. |
+| vLLM is 2-4× faster | Throughput at equal latency vs 2023 baselines; gains come from bigger batches; the paged kernel itself is 20-26% slower. |
 | LoRA on Wq, Wv at r=8 is the recipe | Overturned: all layers, LR about 10× full FT. |
 | LoRA always equals full fine-tuning | Only when data fits adapter capacity. |
 | QLoRA reaches 99.3% of ChatGPT | A GPT-4-judged Vicuna score. |
@@ -41,7 +41,7 @@ One line per claim. Check here before repeating a headline from the list. Detail
 | Item | Status as of 2026-12-20 |
 |---|---|
 | nanoGPT | Deprecated by its author (Nov 2025); use nanochat. |
-| llm.c "$20 GPT-2" | 2024 cost; nanochat's leaderboard is faster and cheaper. |
+| llm.c "$20 GPT-2" | 2024 pretraining-only run (124M, about 90 min, $20); nanochat is the newer end-to-end pipeline (GPT-2 level in about 2 h, $48). |
 | Building Effective Agents tooling | Page banner says the tooling landscape changed; patterns still hold. |
 | Illustrated Transformer | Author points to newer material for MQA and RoPE. |
 | Sinusoidal positions, post-norm, ReLU FFN | Replaced in modern LLMs by RoPE, pre-norm, gated MLPs `[unverified]` except RoPE. |
