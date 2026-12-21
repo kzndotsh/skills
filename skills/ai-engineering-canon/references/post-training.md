@@ -16,7 +16,7 @@ Sources 13-16. Read 2026-12-20. `[unverified]` marks background knowledge not ch
 
 LoRA:
 - Freeze W0; learn ΔW = BA with rank r much smaller than the matrix. B starts at zero so ΔW = 0 at init; scaled by α/r.
-- Merge W0 + BA at deploy: no added latency (adapters added 20-30% latency at batch 1).
+- Merge W0 + (α/r)·BA at deploy: no added latency (adapters added 20-30% latency at batch 1).
 - GPT-3 175B: up to 10,000× fewer trainable params, checkpoint 350 GB → 35 MB (r=4, Wq and Wv), training VRAM 1.2 TB → 350 GB.
 - Matches or beats full fine-tuning: RoBERTa-large GLUE 89.0 with 0.8M params vs 88.9; GPT-3 MNLI-m 91.7 vs 89.5.
 - Paper adapted only Wq and Wv "for simplicity". r=1 was already competitive on GPT-3; r=64 gave no gain.
@@ -28,7 +28,7 @@ LoRA Without Regret:
 - Apply to all layers, especially MLP and MoE. Attention-only underperforms even at matched parameter count. This overturns the original recipe.
 - Best LR is about 10× the full-FT LR (about 15× for runs under 100 steps), roughly independent of rank.
 - LoRA tolerates large batches worse than full FT.
-- For RL, LoRA matches full FT even at rank 1, because policy-gradient RL absorbs about one bit per episode.
+- In their RL experiments (8B models, math rewards), LoRA matched full FT even at rank 1. The authors' intuition: policy-gradient RL absorbs about one bit per episode.
 - Costs about two-thirds of full-FT FLOPs per pass.
 
 Use: default fine-tune. All linear layers, r 16-64, LR about 10× full-FT, moderate batch, fixed α. Natural fit for multi-tenant serving (many adapters, one base). QLoRA when memory-bound.
@@ -65,7 +65,7 @@ Use: default fine-tune. All linear layers, r 16-64, LR about 10× full-FT, moder
 - GRPO: sample G outputs per question; advantage = (r − mean) / std within the group; PPO-style clipped objective plus KL to a reference. No value model.
 - R1-Zero: RL straight on DeepSeek-V3-Base with only rule-based accuracy and format rewards (neural reward models avoided for reward hacking). AIME 2024 pass@1 rose from 15.6% to 77.9%; responses grow longer; reflection ("aha moment") emerges. Readability and language mixing were poor.
 - RL settings: LR 3e-6, KL 0.001, 16 samples per question, max length 32,768, 32 questions per step.
-- R1 pipeline: cold-start long-CoT SFT (thousands of samples) → reasoning RL with a language-consistency reward → rejection-sampling SFT (about 600k reasoning + 200k other) → second RL stage with preference rewards only late, to limit reward hacking.
+- R1 pipeline: cold-start long-CoT SFT (thousands of samples) → reasoning RL with a language-consistency reward → that checkpoint generates rejection-sampled data (about 600k reasoning + 200k other), and SFT restarts from DeepSeek-V3-Base on it → second RL stage with preference rewards only late, to limit reward hacking.
 - R1: AIME 2024 79.8, MATH-500 97.3, GPQA Diamond 71.5, LiveCodeBench 65.9, Codeforces 2029, MMLU 90.8.
 - Distillation: SFT of small models on about 800k R1 samples. Distill-Qwen-32B AIME 72.6; direct RL on Qwen2.5-32B reached only 47.0. Distilling from a strong teacher beats RL on a small model.
 - Didn't work: RL on small bases (7B dense, 16B MoE); process reward models (hard to define, hackable); MCTS.
@@ -82,7 +82,7 @@ Use: default fine-tune. All linear layers, r 16-64, LR about 10× full-FT, moder
 | Memory-bound | QLoRA |
 | Static human or AI preference pairs | SFT, then DPO |
 | Learned reward from rankings, on-policy | PPO with KL anchor and replay mix (InstructGPT) |
-| Checkable answers (math, code, tests) | RL with verifiable rewards (GRPO); LoRA rank 1 can suffice |
+| Checkable answers (math, code, tests) | RL with verifiable rewards (GRPO); LoRA at low rank (rank 1 matched full FT in the tested math RL) |
 | Small reasoning model | Distil traces from a strong teacher, then optionally RL |
 | New knowledge at scale | Not LoRA SFT; continued pretraining or retrieval |
 

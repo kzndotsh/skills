@@ -62,7 +62,7 @@ Misreadings:
 - llm.c: GPT-2/3 pretraining in C/CUDA with a PyTorch reference. #481: GPT-2 124M in about 90 min on 8×A100 80GB for about $20; 10B FineWeb tokens; batch 524,288; about 60% MFU; HellaSwag 29.9 vs GPT-2's 29.4. FLOPs check: 6 × 124e6 × 10e9 = 7.4e18. 350M on 31.5B tokens took 14 h (about $200).
 - nanochat (2026): one-node pipeline (tokenizer, pretrain, finetune, eval, inference, chat UI). GPT-2-level capability in about 2 h on 8×H100 for about $48; a single `--depth` dial sets other hyperparameters. "Time to GPT-2" fell from 3.04 h (Jan 2026) to 1.65 h (Mar 2026). Original GPT-2 cost about $43,000 in 2019.
 - Use: start hands-on with nanochat; keep nanoGPT and llm.c as readable references. Watch MFU, grad norm, val loss and a smooth benchmark such as HellaSwag.
-- Misreadings: llm.c is pretraining only, NVIDIA only. "$20 GPT-2" is the 124M model, not the 1.5B or a chat model.
+- Misreadings: llm.c focuses on pretraining (its README also shows fine-tuning GPT-2 on Shakespeare); the fast path is CUDA, with a CPU fp32 reference. "$20 GPT-2" is the 124M model, not the 1.5B or a chat model.
 
 ## 10. Stanford CS336: Language Modeling from Scratch
 
