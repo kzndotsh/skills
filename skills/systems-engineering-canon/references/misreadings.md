@@ -20,6 +20,9 @@ One line per claim. Check here before repeating a headline. Detail is in the per
 | An idempotency key makes an endpoint idempotent | Only with atomic phases, recovery points and idempotent downstream calls. |
 | Retry a 500 with a fresh key | Stripe v1 replays the cached 500; reconcile the outcome first. |
 | Idempotency-Key is an HTTP standard | Still an IETF draft (-09, Nov 2026). |
+| Stripe returns 422 for a reused key with different params | Stripe returns 400 `idempotency_error` (409 while the first request is in flight); 422 is the IETF draft's suggestion. |
+| 37signals moved 10 PB out of S3 | About 10 PB stored but about 5 PB unique, copied in under 10 days; the AWS account was closed 20 Oct 2025. |
+| Modern latency tables are measured | Bohsali's 2026 table cites nothing per row; cpus.me reuses some 2012 figures. Measure on your own hardware. |
 | Stripe is "v1 forever", so nothing breaks | Date versions carry breaking changes; named majors twice a year since 2024. |
 | ScyllaDB fixed Discord | Request coalescing and key-routed data services did much of the work; hot partitions remain. |
 | Figma built a distributed SQL database | A thin router supporting a narrow SQL subset, no cross-shard transactions. |

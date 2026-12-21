@@ -8,7 +8,7 @@ license: MIT
 
 A fact sheet and decision aid built from a popular 11-item engineering reading list (shrestha on X, Dec 2026: "none of them chased hype. They chose simplicity and owned their failures"). Every source was read on 2026-12-20; the reference files hold figures, mechanisms, checklists, misreadings and what is dated. This skill does not hold the source texts. Fetch a source when the user needs more.
 
-**Trust levels.** Figures come from the fetched source unless tagged `[unverified]`. Several sources were partly read (search excerpts or first sections only); each file ends with a "Not read" list. Say so when an answer depends on a gap.
+**Trust levels.** Figures come from the fetched source unless tagged `[unverified]`. A second pass the same day read in full the sources first seen only as excerpts. What still could not be read (dead pages, slide chart data, a few transcripts) is in the "Not read" list at the end of each file. Say so when an answer depends on a gap.
 
 ## Workflow
 
