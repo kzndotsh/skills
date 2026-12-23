@@ -4,6 +4,7 @@ How investigators read scrapes, mail, chat logs, breach rows and archives so tha
 
 ## Contents
 - Whose words are these
+- Accurate quotes, wrong claims
 - Getting to know an unfamiliar format
 - Passive and historical data has a date
 - Negative results
@@ -36,6 +37,21 @@ Checks that catch this before a quote or first-person claim ("I live in", "I'm 3
 - **Mechanical checks.** Searching the exact phrase across the same thread or file shows whether another author wrote it first.
 - **Some statements can't be placed.** Reporting those as unattributed is more useful than dropping or crediting them silently.
 
+## Accurate quotes, wrong claims
+
+A quote can be word for word and still not support the claim built on it. Finding the phrase in the source is only the first check; reading the whole item is the second.
+
+| What happens | Example | Check |
+| --- | --- | --- |
+| **A cut changes the meaning** | "I was there … that night" drops "nowhere near" | Read the words behind every ellipsis |
+| **The prompt is missing** | A remark called "unprompted" was the answer to a direct question | Read what came just before it |
+| **The report's date becomes the event's date** | An article from 2019 describes a meeting in 2014, and the meeting is logged as 2019 | Record both dates |
+| **A paraphrase counts as a second source** | A profile page repeats the subject's own bio | Ask where the second source got it |
+| **One copy stands in for all of them** | "Last active in March", from an archive that stopped in March | Check where the copy ends, and whether another holds more |
+| **The claim is stronger than the words** | "I think it was him" becomes "identified him" | Carry the speaker's own doubt into the claim |
+
+It helps to record how far each claim was checked: the source was opened and supports all of it, only the quote was matched, or it couldn't be checked. Calling all three "verified" hides the difference.
+
 ## Getting to know an unfamiliar format
 
 Before citing from a new site, export, mail format or chat log, it helps to learn its conventions:
@@ -64,6 +80,7 @@ Passive DNS, WHOIS history, archive captures, cached pages and breach dumps desc
 - **Blind spots.** Note what the search couldn't see: ignored or hidden files, compressed archives, binary files, encoded bodies, placeholder files standing in for real content, truncated captures.
 - **Variants.** Try different spellings, transliterations, case, spacing, handles with and without separators, and header-only fields.
 - **Another route.** A second tool, engine, index or provider.
+- **Incomplete copies.** Two copies of the same material (an export, a scrape, an archive) often have different gaps, so an item missing from one may be in the other.
 - **A scoped statement.** "No match for X in Y using Z (sanity term W found); archives A and B not searched" tells the reader exactly what the negative covers.
 
 For people on the open web, a sanity check can be a known person with a similar footprint who should appear, together with a note of the record classes engines don't index: courts, registries, closed platforms.
