@@ -67,7 +67,6 @@ Tidy identities are where leads tend to get lost.
 - **Shared secrets group accounts.** Reused passwords, recovery addresses, phones and devices all do this. Mapping the whole graph before merging shows where the seams are.
 - **Links are pairwise.** Two addresses sharing a password are linked to each other. That doesn't fold them into a third cluster that uses a different password.
 - **Neutral names help.** Threat-intel teams keep unattributed activity in uncategorised clusters ("cluster A", Mandiant's UNC groups) and merge only on evidence, because an early merge is hard to undo once reports cite it.
-- **Assigning the stray record is a claim.** "Two people account for all of it" holds only if each record is placed on evidence.
 - **Merges are decisions.** Noting what joined two clusters, and what would split them, makes it possible to revisit them later.
 
 ## Shared and rotating identifiers
