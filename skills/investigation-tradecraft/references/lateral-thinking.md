@@ -63,8 +63,14 @@ A running "doesn't fit" list kept alongside the findings is where the next break
 
 - **Change the question.** "Who is X?" can become "who benefits?", "who had access?", or "what had to exist before this?"
 - **Work backwards from what must exist.** A payment needs a recipient, a domain a registrar, a photo a place, an account a sign-up address. A surveillance team needs to travel. Bellingcat reasoned that officers trailing Navalny wouldn't share his flight but would arrive just before him and leave just after. Searching for that itinerary on parallel flights found them.
+- **List the roles that must be filled.** Any running operation has someone who pays, someone who holds the accounts, someone who lets people in, and someone who could switch it off. Name each one. The blanks are the next questions.
 - **Move to the environment.** Associates, followers, family, employers and other users of the same small platform often have weaker OpSec than the target. Looking at them carries a privacy cost for people who aren't subjects, so collection is best kept to what the question needs.
 - **Look at the gaps in the timeline.** Silent periods, the last activity before a deletion, the first appearance of a persona, and the persona that predates the one you know.
+- **Line up the silences.** One person's gap says little. Gaps placed side by side for several people, accounts or sites can show a shared cause, such as an arrest, an outage or a quarrel. Shared holidays and platform downtime do the same, so check those first.
+- **Run an event backwards.** For an outage, a split or a sudden closure: who spoke first, who already seemed to know the cause, and whose account changed later?
+- **Compare a story told twice.** Early tellings often keep details that later ones drop, and later ones may admit a motive. What changed, and what had happened in between? Ordinary memory drifts too, so a difference is a question rather than a lie.
+- **Look for the outline of what was removed.** Deleted material can survive in replies that quote it, thread titles, index pages, notification emails and mirrors.
+- **Read the unguarded moments.** Disputes, farewells and anniversaries bring out names, dates and money that people don't volunteer calmly. Anger also distorts, so these are leads to confirm.
 - **Who else would know?** Communities, former colleagues, mailing lists, local news, court records, trade registries.
 - **Switch modality.**
   - Image to text: OCR, signs, shop names, plug types, licence plates.
