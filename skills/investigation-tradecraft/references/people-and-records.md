@@ -39,11 +39,7 @@ Jr/Sr in the same household, and parents and children sharing a name, are the cl
 A locate is a claim about one person at one place at one time. Skip tracers tend to build it in layers:
 
 1. **The subject's identifier set**: names and variants, date of birth, known phones and emails, vehicles, prior addresses.
-2. **A dated address history**, with each entry marked by its status:
-   - on record (seen in an original record; an address of record, not proof of residence);
-   - corroborated (several independent sources agree);
-   - reported (a single broker or tip);
-   - conflicted.
+2. **A dated address history** that shows how well each entry is supported. An original record, agreement between independent sources, and a single broker hit or tip carry different weight, and conflicts are worth showing. Even an original record gives an address of record, not proof of residence.
 3. **Corroboration from more than one independent source** before saying someone "resides at" an address.
 
 Some distinctions that matter:

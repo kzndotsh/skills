@@ -22,7 +22,7 @@ No single selector settles identity. Strength comes from several independent sig
 | Signal | What it tends to show | Watch for |
 | --- | --- | --- |
 | Same email on two accounts | The same account holder at the time of use | Services that accept unverified addresses; providers recycling addresses; expired domains re-registered; shared family inboxes |
-| Different emails, same unique and complex password | A strong link; reaching `probable` takes corroboration | A password from a public leak reused by someone else; shared credentials in a household or group |
+| Different emails, same unique and complex password | A strong link, stronger still with corroboration | A password from a public leak reused by someone else; shared credentials in a household or group |
 | Password variants on one base word | A strong hint when the base word is uncommon | Common words and patterns that thousands of people choose independently |
 | Different emails, common password | Little | — |
 | Same recovery email or phone | A strong link | Placeholder values; a family or shared contact |

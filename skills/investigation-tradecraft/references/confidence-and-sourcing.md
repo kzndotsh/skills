@@ -6,7 +6,7 @@ How analysts express how sure they are, how likely something is, and how far a s
 - Likelihood and confidence
 - Likelihood vocabularies
 - Confidence levels
-- Grading identity claims
+- How strong is an identity claim
 - Grading sources and information separately
 - Grading someone else's attribution
 - What a well-formed judgment contains
@@ -54,23 +54,29 @@ A common three-level description:
 
 A confidence statement is most useful when it says what would raise it ("a registration record for the account would move this to high").
 
-## Grading identity claims
+## How strong is an identity claim
 
-Words alone ("strong link", "likely the same") drift in meaning over a long investigation. A tier scheme with stated requirements keeps identity claims comparable. One workable scheme from practice:
+Phrases like "strong link" or "likely the same" drift in meaning over a long investigation. What keeps them honest is saying what the claim rests on. Some teams use named levels for this and others describe it in words; either works if readers can see the basis.
 
-| Tier | Typical basis |
-| --- | --- |
-| confirmed | Cryptographic proof such as a signed challenge; an official record (registry, court or company filing); a unique-identifier match on the platform itself; or several independent chains that each hold up alone |
-| probable | A shared unique secret (password, recovery address) plus corroborating metadata, or two independent chains; in either case with no live counter-hypothesis |
-| possible | One strong chain, with counter-hypotheses considered but not eliminated |
-| unverified | Circumstantial evidence, a single data point, a common-name match, or AI output nobody has checked |
+Things that tend to make an identity claim stronger:
+- cryptographic proof, such as a signed challenge;
+- an official record, or a unique-identifier match on the platform itself;
+- several chains with separate origins that each hold up alone;
+- a shared unique secret (password, recovery address) with other details that agree;
+- alternatives that were tested and ruled out.
 
-Whatever scheme you use, some points carry over:
-- **Tier names are labels, not probabilities.** "Probable" as a tier and "probable" as an ICD term mean different things; keeping them visibly distinct avoids confusion.
+Things that tend to keep it weak:
+- a single data point, or purely circumstantial evidence;
+- a match on a common name or handle;
+- AI output nobody has checked;
+- an alternative explanation that is still live.
+
+Some points that carry over between cases:
+- **If you use named levels, they are labels, not probabilities.** "Probable" as a level and "probable" as an ICD term mean different things, and readers may mix them up.
 - **Independence is about origin.** Three chains that all start from one breach row are one chain.
 - **An official record proves a filing, not control.** Nominee directors and borrowed identities exist.
-- **Linking two accounts is not identifying a person.** Grading account-to-account and account-to-person claims separately avoids conflating them. A signature can settle the first. The second needs a record tying the identifier itself to the person, or a verified self-identification; a filing that merely names someone isn't that.
-- **Confidence can creep up without new evidence.** Rereading the same material, or hearing others agree with it, makes a claim feel firmer. If a grade has gone up, it's worth asking what changed.
+- **Linking two accounts is not identifying a person.** Judging account-to-account and account-to-person claims separately avoids conflating them. A signature can settle the first. The second needs a record tying the identifier itself to the person, or a verified self-identification; a filing that merely names someone isn't that.
+- **Confidence can creep up without new evidence.** Rereading the same material, or hearing others agree with it, makes a claim feel firmer. If a claim now reads stronger than it did, it's worth asking what changed.
 
 ## Grading sources and information separately
 
@@ -93,7 +99,7 @@ The ideas behind it are worth keeping even without the codes:
 - **"Cannot be judged" is a legitimate grade.** It is more honest than a guess.
 - **A good source doesn't make the information corroborated.** Corroboration means an independent source.
 - **Grades change.** Re-grade as new corroboration or contradiction arrives.
-- **Consider what the claim does for the speaker.** A statement that raises their standing, excuses them or hurts a rival needs more support than one that costs them something. An admission isn't proof either: people confess falsely, boast of wrongdoing and play a persona.
+- **Consider what the claim does for the speaker.** A statement that raises their standing, excuses them or hurts a rival usually calls for more support than one that costs them something. An admission isn't proof either: people confess falsely, boast of wrongdoing and play a persona.
 - **A report of suspicion is not evidence of the thing suspected.** Bank suspicious activity reports, compliance flags and watchlist entries record that someone was concerned. ICIJ notes that a SAR "is not an accusation" and can't be used as direct evidence in court. They are often derivative, too: of 109 SARs filed by the Panama law firm Alcogal, 87 were written only after authorities or journalists had publicly named the client. A flag that repeats press coverage counts as that coverage, not as a new independent source.
 
 UK policing uses 3x5x2. Source grades are reliable, untested or not reliable. Information grades are:
@@ -148,4 +154,4 @@ Not every note needs all of these. Anything a reader will act on usually does.
 - Admiralty code as reproduced in the MISP taxonomy: <https://github.com/MISP/misp-taxonomies/tree/main/admiralty-scale> (AJP-2.1 itself is not public)
 - ICIJ, "Suspicious activity reports, explained": <https://www.icij.org/investigations/fincen-files/suspicious-activity-reports-explained/>; Pandora Papers data methodology (Alcogal SARs): <https://www.icij.org/investigations/pandora-papers/about-pandora-papers-leak-dataset/>
 - DFRLab, FIAT Attribution Score (2020, reused for 2024): <https://dfrlab.org/2020/09/29/making-sense-of-foreign-interference-claims-on-the-eve-of-the-2020-u-s-election/>, <https://dfrlab.org/2024/10/23/dfrlab-launches-fiat-2024/>
-- The identity tier scheme comes from working practice, not a published standard.
+- The points on identity claims come from working practice, not a published standard.
