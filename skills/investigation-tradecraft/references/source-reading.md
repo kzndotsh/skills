@@ -50,7 +50,7 @@ A quote can be word for word and still not support the claim built on it. Findin
 | **One copy stands in for all of them** | "Last active in March", from an archive that stopped in March | Check where the copy ends, and whether another holds more |
 | **The claim is stronger than the words** | "I think it was him" becomes "identified him" | Carry the speaker's own doubt into the claim |
 
-It helps to record how far each claim was checked: the source was opened and supports all of it, only the quote was matched, or it couldn't be checked. Calling all three "verified" hides the difference.
+Matching a quote and confirming the claim are different amounts of checking. Saying which was done keeps "verified" from meaning both.
 
 ## Getting to know an unfamiliar format
 

@@ -70,7 +70,7 @@ Whatever scheme you use, some points carry over:
 - **Independence is about origin.** Three chains that all start from one breach row are one chain.
 - **An official record proves a filing, not control.** Nominee directors and borrowed identities exist.
 - **Linking two accounts is not identifying a person.** Grading account-to-account and account-to-person claims separately avoids conflating them. A signature can settle the first. The second needs a record tying the identifier itself to the person, or a verified self-identification; a filing that merely names someone isn't that.
-- **Raising a grade takes new evidence.** Rereading the same material, or finding that others agree with it, doesn't move a claim up. Lowering one takes only a gap between the evidence and what the tier requires. Noting the old grade and the reason keeps the change visible.
+- **Confidence can creep up without new evidence.** Rereading the same material, or hearing others agree with it, makes a claim feel firmer. If a grade has gone up, it's worth asking what changed.
 
 ## Grading sources and information separately
 
