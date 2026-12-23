@@ -1,6 +1,6 @@
 ---
 name: investigation-tradecraft
-description: Analytic tradecraft for OSINT, cyber-threat and DFIR investigations - testing identity links and dismissals, competing hypotheses, confidence and source grading, provable negatives, lateral thinking, bots and influence operations, records and due diligence, evidence handling, timelines, legal and ethical limits, OpSec and defensible reporting. Use when locating a person, checking records or company ownership, attributing an account, alias or infrastructure to a person or group, deciding whether two identities are the same, ruling someone in or out, weighing breach, passive-DNS, WHOIS or scraped data, judging whether accounts are bots or a coordinated network, assessing someone else's attribution claim, getting a stuck case moving, writing findings, an abuse report or a law-enforcement referral, or briefing subagents on investigative work.
+description: Investigation tradecraft for OSINT, cyber-threat and DFIR work. Use when attributing an account, alias or infrastructure to a person or group, deciding whether two identities are the same, ruling someone in or out, locating a person, checking records or company ownership, weighing breach, WHOIS, passive-DNS or scraped data, building a timeline, capturing evidence, judging whether accounts are bots or a coordinated network, assessing someone else's attribution claim, getting a stuck case moving, writing findings, an abuse report or a law-enforcement referral, or briefing subagents on investigative work.
 ---
 
 # Investigation Tradecraft
