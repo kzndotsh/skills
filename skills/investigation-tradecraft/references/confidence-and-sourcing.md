@@ -70,6 +70,7 @@ Whatever scheme you use, some points carry over:
 - **Independence is about origin.** Three chains that all start from one breach row are one chain.
 - **An official record proves a filing, not control.** Nominee directors and borrowed identities exist.
 - **Linking two accounts is not identifying a person.** Grading account-to-account and account-to-person claims separately avoids conflating them. A signature can settle the first. The second needs a record tying the identifier itself to the person, or a verified self-identification; a filing that merely names someone isn't that.
+- **Raising a grade takes new evidence.** Rereading the same material, or finding that others agree with it, doesn't move a claim up. Lowering one takes only a gap between the evidence and what the tier requires. Noting the old grade and the reason keeps the change visible.
 
 ## Grading sources and information separately
 
@@ -92,6 +93,7 @@ The ideas behind it are worth keeping even without the codes:
 - **"Cannot be judged" is a legitimate grade.** It is more honest than a guess.
 - **A good source doesn't make the information corroborated.** Corroboration means an independent source.
 - **Grades change.** Re-grade as new corroboration or contradiction arrives.
+- **Consider what the claim does for the speaker.** A statement that raises their standing, excuses them or hurts a rival needs more support than one that costs them something. An admission isn't proof either: people confess falsely, boast of wrongdoing and play a persona.
 - **A report of suspicion is not evidence of the thing suspected.** Bank suspicious activity reports, compliance flags and watchlist entries record that someone was concerned. ICIJ notes that a SAR "is not an accusation" and can't be used as direct evidence in court. They are often derivative, too: of 109 SARs filed by the Panama law firm Alcogal, 87 were written only after authorities or journalists had publicly named the client. A flag that repeats press coverage counts as that coverage, not as a new independent source.
 
 UK policing uses 3x5x2. Source grades are reliable, untested or not reliable. Information grades are:
