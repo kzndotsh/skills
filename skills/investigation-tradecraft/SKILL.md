@@ -10,7 +10,8 @@ Guidance for reaching conclusions that hold up in front of a hostile reader: a d
 Terms used throughout:
 - **selector**: any identifier you can search on (email, handle, phone, IP, wallet, key, analytics id).
 - **chain**: a sequence of pivots from one starting selector to a conclusion.
-- **findings / open questions / contested / disproved**: a useful way to separate claims by status. Findings are evidenced and graded; open questions are unresolved; contested holds evidence pointing both ways; disproved keeps what turned out wrong so it isn't rediscovered. Most projects have their own equivalents.
+
+It helps to keep what is supported, what is still open, what is disputed and what turned out wrong visibly apart, in whatever form the project already uses. Keeping the wrong turns stops them being rediscovered.
 
 ## Lines that are not judgment calls
 
@@ -49,7 +50,7 @@ These are the habits that separate a defensible conclusion from a plausible stor
 
 ## Process
 
-The depth scales with the stakes. A quick lookup mostly needs dated sources, locators and an honest scope for any negative. An identity link, a dismissal, or anything going into a report or referral benefits from the whole process.
+The depth scales with the stakes. A quick lookup mostly needs dated sources, locators and an honest scope for any negative. An identity link, a dismissal, or anything going into a report or referral benefits from more of it. The order below is a common one rather than a required one, and real cases loop back.
 
 1. **Frame.** Separate what is known, what is assumed and what is unknown. When taking over existing work, a Key Assumptions Check (`references/analytic-techniques.md`) surfaces what the previous analyst took for granted.
 2. **Hypothesise before collecting.** Two or more hypotheses, one of them "someone else, or nobody we know of", stop collection from becoming a search for confirmation. A base rate, where one exists, gives the estimate a starting point. Generating widely before judging helps; see `references/lateral-thinking.md`.
@@ -62,7 +63,7 @@ The depth scales with the stakes. A quick lookup mostly needs dated sources, loc
 
 ## Adversarial checklist
 
-Most useful when run twice: once trying to break the link, once trying to break the dismissal. The conclusion you end up with should be the one you tried hardest to destroy.
+Questions to draw on rather than a form to complete. They work in both directions: trying to break the link, and trying to break the dismissal. A conclusion that has survived a real attempt to break it is worth more than one that was only supported.
 
 1. What is the evidence, source by source?
 2. What is the strongest counter-hypothesis, and can it be ruled out with evidence rather than a story? An asserted counter ("the IP was probably reassigned") is itself an unproven claim.
@@ -121,20 +122,16 @@ More on conspicuous absences and related failure modes: `references/bias-and-fai
 
 - **Likelihood and confidence are different things.** Likelihood is how probable something is. Confidence is how good the basis for that estimate is. Keeping them in separate sentences avoids muddling the two.
 - **A fixed vocabulary helps readers.** ICD 203's terms ("almost no chance" through "almost certain") are one widely used scale. Numbers alongside the words help where precision matters. "May", "might" and "could" tend to read as hedges and carry no probability.
-- **Identity claims benefit from graded tiers.** One workable scheme, from practice:
-  - `confirmed`: cryptographic proof, an official record, a unique-identifier match on the platform itself, or several independent chains that each stand up alone.
-  - `probable`: a shared unique secret plus corroborating metadata, or two independent chains, in either case with no live counter-hypothesis.
-  - `possible`: one strong chain, with counter-hypotheses considered but not eliminated.
-  - `unverified`: circumstantial, a single data point, a common name, or unchecked AI output.
+- **Identity claims vary a lot in strength, and the wording can show it.** Cryptographic proof, an official record, or several chains that each stand up alone make a claim strong. A single data point, a common name or unchecked AI output leaves it weak, and a live alternative explanation holds it back whatever else supports it. If the project has its own scale, use that; otherwise plain words with the reason attached work well.
 - **Independence is about origin.** Chains that share a source or a selector are one chain counted twice.
-- **Linking two accounts is not identifying a person.** It helps to grade account-to-account and account-to-person claims separately.
+- **Linking two accounts is not identifying a person.** It helps to judge account-to-account and account-to-person claims separately.
   - A signature can settle an account-to-account link.
   - An account-to-person link needs a record tying the identifier itself to the person, or a verified self-identification. A filing that merely names someone isn't that.
-- **A name answers "who is behind it" only once the step to the person is shown at `probable` or above.** Below that, the account-level finding and the open step are the honest answer.
+- **A name answers "who is behind it" only when the step from account to person has solid support of its own.** Until then, the account-level finding and the open step are the honest answer.
 
-An example judgment:
+One way a judgment can read:
 
-> `acct-B` and `acct-D` are operated by the same person: `possible`. Likely (~65%). Moderate confidence: the decisive link, a shared recovery phone (breach rows 14 and 22), comes from one breach, and the posting-hour overlap (capture 3) is weak corroboration. Alternative: a family-shared phone, not yet ruled out. Ruling that out, or a second independent link, would move this to `probable`.
+> `acct-B` and `acct-D` are likely (~65%) operated by the same person. Moderate confidence: the decisive link, a shared recovery phone (breach rows 14 and 22), comes from one breach, and the posting-hour overlap (capture 3) is weak corroboration. Alternative: a family-shared phone, not yet ruled out. Ruling that out, or a second independent link, would strengthen this.
 
 An attribution that arrives already made (a vendor report, a government statement, a dossier) deserves grading like any other source; `references/confidence-and-sourcing.md` has a checklist for it.
 
@@ -190,5 +187,5 @@ A subagent knows only its brief, and an agent given your hypothesis tends to han
 ## Cautions
 
 - This is method, not law. Collection, retention, leaked-data and reporting rules differ by jurisdiction.
-- The tier scheme and selector weights come from working practice, not a published standard. ICD 203, the Berkeley Protocol, ACPO, Heuer, and the DFRLab, Bellingcat and ICIJ material are cited from primary texts; most items read only through secondary sources are marked in the reference files.
+- The selector weights come from working practice, not a published standard. ICD 203, the Berkeley Protocol, ACPO, Heuer, and the DFRLab, Bellingcat and ICIJ material are cited from primary texts; most items read only through secondary sources are marked in the reference files.
 - Project schemas (where findings go, which tags to use) belong in the project's own instructions. This skill covers the reasoning behind them.
