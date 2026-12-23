@@ -5,6 +5,7 @@ What shared identifiers tend to show and not show, and how investigators merge o
 ## Contents
 - Weighing selectors
 - Weak source classes
+- Comparing a candidate side by side
 - Merging and splitting clusters
 - Shared and rotating identifiers
 - Usernames
@@ -48,6 +49,21 @@ Some sources weaken any signal they carry:
 | Forum self-statements | Persona-building and trolling are common |
 | AI or agent output, including your own | Only as good as the source it can be traced back to |
 | Vigilante or "hunter" group dossiers, anonymous tips | Framing, malicious accusation and mistaken identity are common |
+
+## Comparing a candidate side by side
+
+When a link rests on many small matches, a table shows what a paragraph hides. One row per attribute (age, places, languages, job, skills, dates, equipment):
+
+| Attribute | What the subject's side shows | What the candidate's record shows | Fit, conflict or unknown | How many others would fit |
+| --- | --- | --- | --- | --- |
+| Occupation | Says they work nights in a hospital (post 41) | Nursing licence, active that year | Fit | Thousands in the region |
+| Location | Describes a local flood the day it happened (post 58) | Lived two streets away | Fit | A few thousand |
+| Language | Native-level Portuguese (posts 12, 60) | No sign of it | Unknown | — |
+
+- **The last column does most of the work.** Ten fits that each match thousands of people can still leave a crowd. Attributes also overlap: a job, a town and a commute may be one fact seen three times.
+- **"Unknown" stays visible.** Leaving those rows out makes the match look more complete than it is.
+- **The strongest rival gets the same table.** If nobody else has been compared, the table shows that the candidate fits, not that they fit best.
+- **Remove the strongest row and look again.** What is left shows whether the link rests on one item or several.
 
 ## Merging and splitting clusters
 
