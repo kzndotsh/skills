@@ -85,11 +85,9 @@ Passive DNS, WHOIS history, archive captures, cached pages and breach dumps desc
 
 For people on the open web, a sanity check can be a known person with a similar footprint who should appear, together with a note of the record classes engines don't index: courts, registries, closed platforms.
 
-Not finding a link and finding there is none are different results. It is worth saying which one you have.
-
 ## Large inputs
 
-Volume is not confidence. Two hundred rows that trace to one scraped source are one source. With large datasets:
+With large datasets:
 - reading a sample closely before aggregating shows what a row actually means;
 - counting by distinct origin rather than by row gives a truer picture;
 - the rows that don't fit the pattern are often worth reading before summarising the ones that do (see "Triage without burying the outlier" in `SKILL.md`).

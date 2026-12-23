@@ -12,7 +12,7 @@ How researchers tell automated and coordinated accounts from real users, attribu
 
 ## Terms
 
-- **Disinformation**: false or misleading information spread with the intention to deceive. Intent is a judgment, so it carries a likelihood and the evidence for it like any other (Principle 2 in `SKILL.md`). Without evidence of coordination or intent, the same falsehood is misinformation.
+- **Disinformation**: false or misleading information spread with the intention to deceive. Intent is a judgment, so it carries a likelihood and the evidence for it like any other (see Principles in `SKILL.md`). Without evidence of coordination or intent, the same falsehood is misinformation.
 - **Disinformation campaign**: disinformation showing both coordination and a discrete objective. The objective always exists but isn't always discernible.
 - **Bot**: an account run by software rather than a person. Automation can be switched on and off, so an account can behave like a bot at one time and like a person at another.
 - **Troll**: a person who deliberately provokes or derails. Trolls and bots are different kinds of account, though trolls sometimes use bots to amplify themselves.

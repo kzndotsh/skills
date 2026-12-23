@@ -75,10 +75,8 @@ Logs and drafts may be read by opposing counsel or the subject in litigation, so
 
 ## Harmful and illegal content
 
-- **Suspected child sexual abuse material is not downloaded, opened, rendered, screenshotted, saved or forwarded.** Rendering a page caches its images, which in some jurisdictions counts as making a copy, so suspected sites call for text-only fetching with media and scripts off. The URL, the time and the surrounding text are what the human needs to report it. Reporting routes include the NCMEC CyberTipline in the US, the IWF in the UK, the hotline in the hosting country, and the platform itself. When it's unclear whether something qualifies, asking is better than opening.
-- **Images that may show a child stay out of reverse-image and face-search services, and image searches on offender terms are off the table.**
-- **Offender vocabulary is best sourced from the human or vetted LE and NGO references.** Building it by browsing offender spaces is not appropriate.
-- **In cases that may involve children or illegal content, media stays unfetched.** Record the URL or filename. The human decides on any specific item, except suspected CSAM, which stays unfetched whoever names it.
+The limits in `SKILL.md` on suspected CSAM, images that may show a child, and unfetched media apply here in full. For a report, the URL, the time and the surrounding text are what the human needs. For media left unfetched, record the URL or filename.
+
 - **Graphic material.** A warning and a text description usually serve better than surfacing it directly.
 - **Repeated exposure harms the people reviewing it.** Vicarious trauma builds up over time, and resilience doesn't stop it; people can feel fine for a long time until one day they don't. Habits practitioners use:
   - asking whether the item has to be viewed at all, since what is seen can't be unseen;
@@ -105,7 +103,7 @@ Logs and drafts may be read by opposing counsel or the subject in litigation, so
 
 ## Data minimisation
 
-Collecting what is relevant to a clear question, and keeping bystanders' personal data out of notes and work product, reduces exposure and disclosure burdens. Minimisation concerns what is stored and shared. It is not a reason to drop a lawful lead on someone whose involvement is the open question. Nor is that principle a licence for bulk collection on everyone who matches a filter. A bulk query is better preceded by a stated purpose, and its output kept to what that purpose needs.
+Collecting what is relevant to a clear question, and keeping bystanders' personal data out of notes and work product, reduces exposure and disclosure burdens. Minimisation concerns what is stored and shared. It is not a reason to drop a lawful lead on someone whose involvement is the open question. Bulk collection on everyone who matches a filter is a different matter; see "Naming and profiling are disclosures too" in `SKILL.md`.
 
 ## Before publishing
 
@@ -150,7 +148,7 @@ Habits that make a write-up checkable:
 - **Attribution claims in referrals and publications** are usually limited to the best-supported ones, each checkable from the cited evidence. IPs serve as leads for legal process rather than location proof.
 - **Claims that can't be traced to an openable source** belong in a clearly marked unverified section of a referral, or are left out. This applies especially to claims inherited from someone else's dossier.
 - **Material with custody problems.** It is better to rest claims on the independent source, while disclosing where the lead started.
-- **Credentials** (passwords, password hashes, tokens, cookies) are never written out in full. A source and row reference is enough to show the match, inside the team and out. Hash prefixes are not a safe stand-in: a weak password can be guessed back from one.
+- **Credentials** are cited by source and row, inside the team and out (see the limits in `SKILL.md`).
 - **Re-check before sending.** Hashes and live state are worth verifying close to sending.
 - **Jurisdiction.** Reports tend to work best where the recipient can act: the hosting country's hotline or regulator as well as the international ones.
 - **Keep a record.** Logging each report (date, recipient, URLs, ticket, response) builds the case for escalation. An ignored report supports the next step up, such as host to upstream provider, or registrar to registry.

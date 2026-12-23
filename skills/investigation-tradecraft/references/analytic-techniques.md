@@ -100,8 +100,6 @@ Context changes what examiners see. Forensic science's response:
 4. **Verify blind.** A second examiner who has seen the first conclusion tends to agree with it, so that agreement isn't independent. A verifier given the evidence and the question, without the answer, gives a real second opinion.
 5. **Track agreement when categorising.** When cases are being sorted into categories, two coders working separately show which categories can be applied consistently. In DFRLab's disinformation codebook, coders agreed most on observable facts and least on technique and intent. Categories that independent coders can't agree on are better refined or dropped than relied on.
 
-The same applies to delegating to a subagent. Selectors and a question produce an independent check; the expected answer produces a confirmation.
-
 ## Sources
 
 - Heuer, *Psychology of Intelligence Analysis*, ch. 8 (ACH) and ch. 5, 10 (more information, anchoring): <https://www.cia.gov/resources/csi/static/Pyschology-of-Intelligence-Analysis.pdf>

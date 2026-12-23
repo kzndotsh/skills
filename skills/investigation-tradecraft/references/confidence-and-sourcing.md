@@ -73,7 +73,6 @@ Things that tend to keep it weak:
 
 Some points that carry over between cases:
 - **If you use named levels, they are labels, not probabilities.** "Probable" as a level and "probable" as an ICD term mean different things, and readers may mix them up.
-- **Independence is about origin.** Three chains that all start from one breach row are one chain.
 - **An official record proves a filing, not control.** Nominee directors and borrowed identities exist.
 - **Linking two accounts is not identifying a person.** Judging account-to-account and account-to-person claims separately avoids conflating them. A signature can settle the first. The second needs a record tying the identifier itself to the person, or a verified self-identification; a filing that merely names someone isn't that.
 - **Confidence can creep up without new evidence.** Rereading the same material, or hearing others agree with it, makes a claim feel firmer. If a claim now reads stronger than it did, it's worth asking what changed.
